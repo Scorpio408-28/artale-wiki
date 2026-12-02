@@ -384,6 +384,277 @@
         "gun"
       ],
       "attack": 10
+    },
+    "noblesse": {
+      "name": "貴族",
+      "family": "cygnus",
+      "weapon": [
+        "sword",
+        "wand",
+        "bow",
+        "dagger",
+        "knuckle",
+        "gun"
+      ],
+      "attack": 0
+    },
+    "dawn_warrior_1": {
+      "name": "聖魂劍士",
+      "family": "cygnus",
+      "gearClass": "warrior",
+      "weapon": [
+        "sword"
+      ],
+      "groups": [
+        "sword"
+      ],
+      "attack": 7
+    },
+    "dawn_warrior_2": {
+      "name": "聖魂劍士（二轉）",
+      "family": "cygnus",
+      "gearClass": "warrior",
+      "weapon": [
+        "sword"
+      ],
+      "groups": [
+        "sword"
+      ],
+      "attack": 10,
+      "parent": "dawn_warrior_1",
+      "tier": 2
+    },
+    "dawn_warrior_3": {
+      "name": "聖魂劍士（三轉）",
+      "family": "cygnus",
+      "gearClass": "warrior",
+      "weapon": [
+        "sword"
+      ],
+      "groups": [
+        "sword"
+      ],
+      "attack": 10,
+      "parent": "dawn_warrior_2",
+      "tier": 3
+    },
+    "dawn_warrior_4": {
+      "name": "聖魂劍士（四轉）",
+      "family": "cygnus",
+      "gearClass": "warrior",
+      "weapon": [
+        "sword"
+      ],
+      "groups": [
+        "sword"
+      ],
+      "attack": 10,
+      "parent": "dawn_warrior_3",
+      "tier": 4
+    },
+    "blaze_wizard_1": {
+      "name": "烈焰巫師",
+      "family": "cygnus",
+      "gearClass": "magician",
+      "weapon": [
+        "wand"
+      ],
+      "attack": 9
+    },
+    "blaze_wizard_2": {
+      "name": "烈焰巫師（二轉）",
+      "family": "cygnus",
+      "gearClass": "magician",
+      "weapon": [
+        "wand"
+      ],
+      "attack": 12,
+      "parent": "blaze_wizard_1",
+      "tier": 2
+    },
+    "blaze_wizard_3": {
+      "name": "烈焰巫師（三轉）",
+      "family": "cygnus",
+      "gearClass": "magician",
+      "weapon": [
+        "wand"
+      ],
+      "attack": 12,
+      "parent": "blaze_wizard_2",
+      "tier": 3
+    },
+    "blaze_wizard_4": {
+      "name": "烈焰巫師（四轉）",
+      "family": "cygnus",
+      "gearClass": "magician",
+      "weapon": [
+        "wand"
+      ],
+      "attack": 12,
+      "parent": "blaze_wizard_3",
+      "tier": 4
+    },
+    "wind_archer_1": {
+      "name": "破風使者",
+      "family": "cygnus",
+      "gearClass": "bowman",
+      "weapon": [
+        "bow"
+      ],
+      "groups": [
+        "bow"
+      ],
+      "attack": 7
+    },
+    "wind_archer_2": {
+      "name": "破風使者（二轉）",
+      "family": "cygnus",
+      "gearClass": "bowman",
+      "weapon": [
+        "bow"
+      ],
+      "groups": [
+        "bow"
+      ],
+      "attack": 10,
+      "parent": "wind_archer_1",
+      "tier": 2
+    },
+    "wind_archer_3": {
+      "name": "破風使者（三轉）",
+      "family": "cygnus",
+      "gearClass": "bowman",
+      "weapon": [
+        "bow"
+      ],
+      "groups": [
+        "bow"
+      ],
+      "attack": 10,
+      "parent": "wind_archer_2",
+      "tier": 3
+    },
+    "wind_archer_4": {
+      "name": "破風使者（四轉）",
+      "family": "cygnus",
+      "gearClass": "bowman",
+      "weapon": [
+        "bow"
+      ],
+      "groups": [
+        "bow"
+      ],
+      "attack": 10,
+      "parent": "wind_archer_3",
+      "tier": 4
+    },
+    "night_walker_1": {
+      "name": "暗夜行者",
+      "family": "cygnus",
+      "gearClass": "thief",
+      "weapon": [
+        "claw"
+      ],
+      "groups": [
+        "claw"
+      ],
+      "attack": 8
+    },
+    "night_walker_2": {
+      "name": "暗夜行者（二轉）",
+      "family": "cygnus",
+      "gearClass": "thief",
+      "weapon": [
+        "claw"
+      ],
+      "groups": [
+        "claw"
+      ],
+      "attack": 11,
+      "parent": "night_walker_1",
+      "tier": 2
+    },
+    "night_walker_3": {
+      "name": "暗夜行者（三轉）",
+      "family": "cygnus",
+      "gearClass": "thief",
+      "weapon": [
+        "claw"
+      ],
+      "groups": [
+        "claw"
+      ],
+      "attack": 11,
+      "parent": "night_walker_2",
+      "tier": 3
+    },
+    "night_walker_4": {
+      "name": "暗夜行者（四轉）",
+      "family": "cygnus",
+      "gearClass": "thief",
+      "weapon": [
+        "claw"
+      ],
+      "groups": [
+        "claw"
+      ],
+      "attack": 11,
+      "parent": "night_walker_3",
+      "tier": 4
+    },
+    "thunder_breaker_1": {
+      "name": "閃雷悍將",
+      "family": "cygnus",
+      "gearClass": "pirate",
+      "weapon": [
+        "knuckle"
+      ],
+      "groups": [
+        "knuckle"
+      ],
+      "attack": 7
+    },
+    "thunder_breaker_2": {
+      "name": "閃雷悍將（二轉）",
+      "family": "cygnus",
+      "gearClass": "pirate",
+      "weapon": [
+        "knuckle"
+      ],
+      "groups": [
+        "knuckle"
+      ],
+      "attack": 10,
+      "parent": "thunder_breaker_1",
+      "tier": 2
+    },
+    "thunder_breaker_3": {
+      "name": "閃雷悍將（三轉）",
+      "family": "cygnus",
+      "gearClass": "pirate",
+      "weapon": [
+        "knuckle"
+      ],
+      "groups": [
+        "knuckle"
+      ],
+      "attack": 10,
+      "parent": "thunder_breaker_2",
+      "tier": 3
+    },
+    "thunder_breaker_4": {
+      "name": "閃雷悍將（四轉）",
+      "family": "cygnus",
+      "gearClass": "pirate",
+      "weapon": [
+        "knuckle"
+      ],
+      "groups": [
+        "knuckle"
+      ],
+      "attack": 10,
+      "parent": "thunder_breaker_3",
+      "tier": 4
     }
   },
   "items": {
@@ -5535,6 +5806,14 @@
       "name": "[技能書] 魔龍降臨 20〔拳霸〕",
       "slot": "skillbook"
     },
+    "book_nw_bat_affinity_20": {
+      "name": "[技能書] 蝙蝠交流 20〔暗夜行者〕",
+      "slot": "skillbook"
+    },
+    "book_tb_whale_20": {
+      "name": "[技能書] 鯨噬 20〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
     "eq_337847058548": {
       "name": "紅色海盜帽",
       "slot": "hat"
@@ -6183,6 +6462,14 @@
       "name": "[技能書] 閃‧連殺 20〔拳霸〕",
       "slot": "skillbook"
     },
+    "book_tb_lightning_fist_20": {
+      "name": "[技能書] 閃電疾拳 20〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
+    "book_tb_flash_20": {
+      "name": "[技能書] 閃光 20〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
     "mat_17f9b8dcf2b6": {
       "name": "龍魂石",
       "slot": "material",
@@ -6288,7 +6575,7 @@
       "slot": "weapon"
     },
     "book_power_stance_20": {
-      "name": "[技能書] 格擋 20〔劍士共用〕",
+      "name": "[技能書] 格擋 20〔劍士共用／聖魂劍士〕",
       "slot": "skillbook"
     },
     "book_rush_20": {
@@ -6304,7 +6591,7 @@
       "slot": "skillbook"
     },
     "book_bow_expert_20": {
-      "name": "[技能書] 弓術精通 20〔箭神〕",
+      "name": "[技能書] 弓術精通 20〔箭神／破風使者〕",
       "slot": "skillbook"
     },
     "book_frostprey_20": {
@@ -6317,6 +6604,22 @@
     },
     "book_rapid_fire_20": {
       "name": "[技能書] 瞬‧迅雷 20〔槍神〕",
+      "slot": "skillbook"
+    },
+    "book_dw_brave_slash_20": {
+      "name": "[技能書] 英勇狂斬 20〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
+    "book_bw_fire_walk_20": {
+      "name": "[技能書] 火步行 20〔烈焰巫師〕",
+      "slot": "skillbook"
+    },
+    "book_bw_fire_curtain_20": {
+      "name": "[技能書] 火幕 20〔烈焰巫師〕",
+      "slot": "skillbook"
+    },
+    "book_tb_thunder_will_20": {
+      "name": "[技能書] 雷霆意志 20〔閃雷悍將〕",
       "slot": "skillbook"
     },
     "eq_e178b8835471": {
@@ -6459,6 +6762,14 @@
       "name": "[技能書] 海盜加農炮 20〔槍神〕",
       "slot": "skillbook"
     },
+    "book_bw_fire_storm_20": {
+      "name": "[技能書] 火風暴 20〔烈焰巫師〕",
+      "slot": "skillbook"
+    },
+    "book_nw_evasion_20": {
+      "name": "[技能書] 躲避 20〔暗夜行者〕",
+      "slot": "skillbook"
+    },
     "eq_0013c2b4365c": {
       "name": "綠色尼爾哲頭盔",
       "slot": "hat"
@@ -6519,6 +6830,18 @@
       "name": "[技能書] 最終極速 20〔海盜共用〕",
       "slot": "skillbook"
     },
+    "book_nw_advanced_thunderbird_20": {
+      "name": "[技能書] 進階黑暗雷鳥 20〔暗夜行者〕",
+      "slot": "skillbook"
+    },
+    "book_nw_poison_bomb_20": {
+      "name": "[技能書] 毒炸彈 20〔暗夜行者〕",
+      "slot": "skillbook"
+    },
+    "book_tb_advanced_lightning_20": {
+      "name": "[技能書] 進階閃電 20〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
     "eq_9bba9f8d1a42": {
       "name": "綠色卡奈頭巾",
       "slot": "hat"
@@ -6575,6 +6898,18 @@
       "name": "[技能書] 海盜魚雷 20〔槍神〕",
       "slot": "skillbook"
     },
+    "book_dw_soul_echo_30": {
+      "name": "[技能書] 靈魂迴響 30〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
+    "book_dw_guardian_armor_20": {
+      "name": "[技能書] 守護者之甲 20〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
+    "book_dw_soul_sword_30": {
+      "name": "[技能書] 魂之劍 30〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
     "eq_24cb8f952359": {
       "name": "綠色巴爾帽",
       "slot": "hat"
@@ -6601,6 +6936,10 @@
     },
     "book_assassinate_20": {
       "name": "[技能書] 致命暗殺 20〔暗影神偷〕",
+      "slot": "skillbook"
+    },
+    "book_bw_ifrit_20": {
+      "name": "[技能書] 烈焰水靈 20〔烈焰巫師〕",
       "slot": "skillbook"
     },
     "eq_e9b4cbbca133": {
@@ -6645,6 +6984,18 @@
     },
     "book_bullseye_20": {
       "name": "[技能書] 精準砲擊 20〔槍神〕",
+      "slot": "skillbook"
+    },
+    "book_dw_soul_echo_20": {
+      "name": "[技能書] 靈魂迴響 20〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
+    "book_wa_gale_crossbow_20": {
+      "name": "[技能書] 疾風光速神弩 20〔破風使者〕",
+      "slot": "skillbook"
+    },
+    "book_wa_gale_barrage_20": {
+      "name": "[技能書] 疾風掃射 20〔破風使者〕",
       "slot": "skillbook"
     },
     "mat_520a78662a83": {
@@ -6734,11 +7085,15 @@
       "slot": "overall"
     },
     "book_power_stance_30": {
-      "name": "[技能書] 格擋 30〔劍士共用〕",
+      "name": "[技能書] 格擋 30〔劍士共用／聖魂劍士〕",
       "slot": "skillbook"
     },
     "book_venomous_star_30": {
       "name": "[技能書] 飛毒殺 30〔盜賊共用〕",
+      "slot": "skillbook"
+    },
+    "book_tb_thunder_will_30": {
+      "name": "[技能書] 雷霆意志 30〔閃雷悍將〕",
       "slot": "skillbook"
     },
     "eq_19a569f8046b": {
@@ -7057,6 +7412,10 @@
       "name": "[技能書] 魔龍降臨 30〔拳霸〕",
       "slot": "skillbook"
     },
+    "book_tb_whale_30": {
+      "name": "[技能書] 鯨噬 30〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
     "mat_3085a1f31a99": {
       "name": "奶油烤章魚",
       "slot": "material",
@@ -7101,6 +7460,22 @@
     },
     "book_demolition_20": {
       "name": "[技能書] 閃‧爆破 20〔拳霸〕",
+      "slot": "skillbook"
+    },
+    "book_dw_soul_sword_20": {
+      "name": "[技能書] 魂之劍 20〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
+    "book_wa_feather_20": {
+      "name": "[技能書] 身輕如羽 20〔破風使者〕",
+      "slot": "skillbook"
+    },
+    "book_wa_wind_prayer_20": {
+      "name": "[技能書] 風之祈禱 20〔破風使者〕",
+      "slot": "skillbook"
+    },
+    "book_nw_throwing_expert_20": {
+      "name": "[技能書] 投擲專家 20〔暗夜行者〕",
       "slot": "skillbook"
     },
     "eq_05c0827f2cb9": {
@@ -7568,7 +7943,7 @@
       "slot": "skillbook"
     },
     "book_meteor_shower_20": {
-      "name": "[技能書] 火流星 20〔大魔導士（火毒）〕",
+      "name": "[技能書] 火流星 20〔大魔導士（火毒）／烈焰巫師〕",
       "slot": "skillbook"
     },
     "book_blizzard_4th_20": {
@@ -7583,6 +7958,10 @@
       "name": "[技能書] 三飛閃 20〔夜使者〕",
       "slot": "skillbook"
     },
+    "book_nw_quintuple_throw_20": {
+      "name": "[技能書] 五連投擲 20〔暗夜行者〕",
+      "slot": "skillbook"
+    },
     "frontier_relic_overseer": {
       "name": "深淵監督者的遺跡碎片",
       "slot": "material",
@@ -7594,7 +7973,7 @@
       "slot": "skillbook"
     },
     "book_meteor_shower_30": {
-      "name": "[技能書] 火流星 30〔大魔導士（火毒）〕",
+      "name": "[技能書] 火流星 30〔大魔導士（火毒）／烈焰巫師〕",
       "slot": "skillbook"
     },
     "book_blizzard_4th_30": {
@@ -7632,6 +8011,48 @@
     "book_battleship_cannon_30": {
       "name": "[技能書] 海盜加農炮 30〔槍神〕",
       "slot": "skillbook"
+    },
+    "book_wa_gale_crossbow_30": {
+      "name": "[技能書] 疾風光速神弩 30〔破風使者〕",
+      "slot": "skillbook"
+    },
+    "book_wa_gale_barrage_30": {
+      "name": "[技能書] 疾風掃射 30〔破風使者〕",
+      "slot": "skillbook"
+    },
+    "book_nw_quintuple_throw_30": {
+      "name": "[技能書] 五連投擲 30〔暗夜行者〕",
+      "slot": "skillbook"
+    },
+    "book_tb_lightning_fist_30": {
+      "name": "[技能書] 閃電疾拳 30〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
+    "book_tb_flash_30": {
+      "name": "[技能書] 閃光 30〔閃雷悍將〕",
+      "slot": "skillbook"
+    },
+    "mat_f2a17a429486": {
+      "name": "海藍寶石母礦",
+      "slot": "material",
+      "sellPrice": 150,
+      "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
+    },
+    "mat_8fadcff9fc00": {
+      "name": "鋰礦石母礦",
+      "slot": "material",
+      "sellPrice": 150,
+      "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
+    },
+    "eq_764df098cf00": {
+      "name": "戰鬥弓",
+      "slot": "weapon"
+    },
+    "mat_cbff226167f7": {
+      "name": "蛋白石母礦",
+      "slot": "material",
+      "sellPrice": 150,
+      "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
     },
     "gacha_ticket": {
       "name": "轉蛋券",
@@ -7905,6 +8326,10 @@
       "name": "[技能書] 召喚鳳凰 30〔箭神〕",
       "slot": "skillbook"
     },
+    "book_dw_guardian_armor_30": {
+      "name": "[技能書] 守護者之甲 30〔聖魂劍士〕",
+      "slot": "skillbook"
+    },
     "sc_33ec670afb9b": {
       "name": "頭盔體力卷軸10%",
       "slot": "scroll"
@@ -7951,6 +8376,10 @@
     },
     "book_shadow_shifter_plus_30": {
       "name": "[技能書] 瞬身迴避+ 30〔暗影神偷〕",
+      "slot": "skillbook"
+    },
+    "book_nw_evasion_30": {
+      "name": "[技能書] 躲避 30〔暗夜行者〕",
       "slot": "skillbook"
     },
     "eq_63df797f7684": {
@@ -8003,6 +8432,14 @@
     },
     "book_dragons_breath_30": {
       "name": "[技能書] 龍魂之箭 30〔弓箭手共用〕",
+      "slot": "skillbook"
+    },
+    "book_bw_fire_walk_30": {
+      "name": "[技能書] 火步行 30〔烈焰巫師〕",
+      "slot": "skillbook"
+    },
+    "book_bw_fire_curtain_30": {
+      "name": "[技能書] 火幕 30〔烈焰巫師〕",
       "slot": "skillbook"
     },
     "eq_28763c4f02c4": {
@@ -8343,12 +8780,6 @@
       "sellPrice": 100,
       "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
     },
-    "mat_cbff226167f7": {
-      "name": "蛋白石母礦",
-      "slot": "material",
-      "sellPrice": 150,
-      "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
-    },
     "mat_ab945a02b696": {
       "name": "肥肥五目石",
       "slot": "material",
@@ -8385,12 +8816,6 @@
       "sellPrice": 5,
       "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
     },
-    "mat_8fadcff9fc00": {
-      "name": "鋰礦石母礦",
-      "slot": "material",
-      "sellPrice": 150,
-      "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
-    },
     "mat_13e98bcb6547": {
       "name": "雙手棍製作催化劑",
       "slot": "material",
@@ -8401,12 +8826,6 @@
       "name": "長槍製作催化劑",
       "slot": "material",
       "sellPrice": 100,
-      "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
-    },
-    "mat_f2a17a429486": {
-      "name": "海藍寶石母礦",
-      "slot": "material",
-      "sellPrice": 150,
       "priceSource": "經典楓之谷 v83 NPC 收購價（阿泰爾未公開，待核對）"
     },
     "mat_c21782b048ab": {
@@ -22621,6 +23040,151 @@
         "frontier_sentinel",
         "frontier_ancient",
         "frontier_overseer"
+      ]
+    },
+    "ereve": {
+      "name": "耶雷弗",
+      "sourceName": "Ereve",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 1,
+      "monsters": [],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "lootHint": "安全區；可免費搭船往返維多利亞島・魔法森林碼頭。"
+    },
+    "ereve_training_1": {
+      "name": "耶雷弗・修煉森林 I",
+      "sourceName": "Training Forest I",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 3,
+      "monsters": [
+        "ereve_tino",
+        "ereve_tiv"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1"
+      ]
+    },
+    "ereve_tino_forest": {
+      "name": "耶雷弗・提諾之林",
+      "sourceName": "Tino's Forest",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 1,
+      "monsters": [
+        "ereve_tino"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_tino_forest"
+      ]
+    },
+    "ereve_tiv_forest": {
+      "name": "耶雷弗・提布之林",
+      "sourceName": "Tiv's Forest",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 3,
+      "monsters": [
+        "ereve_tiv"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_tiv_forest"
+      ]
+    },
+    "ereve_training_2": {
+      "name": "耶雷弗・修煉森林 II",
+      "sourceName": "Training Forest II",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 5,
+      "monsters": [
+        "ereve_timu",
+        "ereve_tiru"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_training_2"
+      ]
+    },
+    "ereve_timu_forest": {
+      "name": "耶雷弗・提姆之林",
+      "sourceName": "Timu's Forest",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 5,
+      "monsters": [
+        "ereve_timu"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_training_2",
+        "ereve_timu_forest"
+      ]
+    },
+    "ereve_tiru_forest": {
+      "name": "耶雷弗・提魯之林",
+      "sourceName": "Tiru's Forest",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 7,
+      "monsters": [
+        "ereve_tiru"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_training_2",
+        "ereve_tiru_forest"
+      ]
+    },
+    "ereve_training_3": {
+      "name": "耶雷弗・修煉森林 III",
+      "sourceName": "Training Forest III",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 8,
+      "monsters": [
+        "ereve_tiru",
+        "ereve_tiguru"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_training_2",
+        "ereve_training_3"
+      ]
+    },
+    "ereve_tiguru_forest": {
+      "name": "耶雷弗・提古爾之林",
+      "sourceName": "Tiguru's Forest",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 9,
+      "monsters": [
+        "ereve_tiguru"
+      ],
+      "source": "暫定：經典 v83，Artale 查不到",
+      "route": [
+        "ereve",
+        "ereve_training_1",
+        "ereve_training_2",
+        "ereve_training_3",
+        "ereve_tiguru_forest"
       ]
     },
     "henesys_gacha": {
@@ -37702,6 +38266,14 @@
         {
           "id": "book_dragon_strike_20",
           "chance": 0.0003
+        },
+        {
+          "id": "book_nw_bat_affinity_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_whale_20",
+          "chance": 0.0003
         }
       ]
     },
@@ -40927,6 +41499,14 @@
         {
           "id": "book_barrage_20",
           "chance": 0.0003
+        },
+        {
+          "id": "book_tb_lightning_fist_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_flash_20",
+          "chance": 0.0003
         }
       ]
     },
@@ -41280,6 +41860,22 @@
         },
         {
           "id": "book_rapid_fire_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_dw_brave_slash_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_bw_fire_walk_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_bw_fire_curtain_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_thunder_will_20",
           "chance": 0.0003
         }
       ]
@@ -41824,6 +42420,14 @@
         {
           "id": "book_battleship_cannon_20",
           "chance": 0.0003
+        },
+        {
+          "id": "book_bw_fire_storm_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_evasion_20",
+          "chance": 0.0003
         }
       ]
     },
@@ -41969,6 +42573,18 @@
         },
         {
           "id": "book_speed_infusion_buc_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_advanced_thunderbird_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_poison_bomb_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_advanced_lightning_20",
           "chance": 0.0003
         }
       ]
@@ -42135,6 +42751,18 @@
         {
           "id": "book_battleship_torpedo_20",
           "chance": 0.0003
+        },
+        {
+          "id": "book_dw_soul_echo_30",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_dw_guardian_armor_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_dw_soul_sword_30",
+          "chance": 0.0003
         }
       ]
     },
@@ -42252,6 +42880,10 @@
         },
         {
           "id": "book_assassinate_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_bw_ifrit_20",
           "chance": 0.0003
         }
       ]
@@ -42390,6 +43022,18 @@
         },
         {
           "id": "book_bullseye_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_dw_soul_echo_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_gale_crossbow_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_gale_barrage_20",
           "chance": 0.0003
         }
       ]
@@ -43135,6 +43779,14 @@
         },
         {
           "id": "book_power_stance_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_thunder_will_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_thunder_will_30",
           "chance": 0.0003
         }
       ]
@@ -45309,6 +45961,10 @@
         {
           "id": "book_dragon_strike_30",
           "chance": 0.0003
+        },
+        {
+          "id": "book_tb_whale_30",
+          "chance": 0.0003
         }
       ]
     },
@@ -45455,6 +46111,10 @@
         },
         {
           "id": "book_wrath_of_octopi_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_bat_affinity_20",
           "chance": 0.0003
         }
       ]
@@ -45694,6 +46354,22 @@
         },
         {
           "id": "book_demolition_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_dw_soul_sword_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_feather_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_wind_prayer_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_throwing_expert_20",
           "chance": 0.0003
         }
       ]
@@ -53479,6 +54155,30 @@
         {
           "id": "book_battleship_cannon_20",
           "chance": 0.0003
+        },
+        {
+          "id": "book_dw_soul_echo_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_gale_crossbow_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_gale_barrage_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_lightning_fist_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_flash_20",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_quintuple_throw_20",
+          "chance": 0.0003
         }
       ]
     },
@@ -53665,6 +54365,240 @@
         {
           "id": "book_battleship_cannon_30",
           "chance": 0.0003
+        },
+        {
+          "id": "book_dw_soul_echo_30",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_gale_crossbow_30",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_wa_gale_barrage_30",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_nw_quintuple_throw_30",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_lightning_fist_30",
+          "chance": 0.0003
+        },
+        {
+          "id": "book_tb_flash_30",
+          "chance": 0.0003
+        }
+      ]
+    },
+    "ereve_tino": {
+      "name": "提諾",
+      "englishName": "Tino",
+      "level": 1,
+      "hp": 9,
+      "exp": 4,
+      "attack": 2,
+      "mesos": [
+        4,
+        6
+      ],
+      "drop": "mat_e36ef03a550f",
+      "dropRate": 0.007,
+      "source": "暫定：經典 v83，Artale 查不到",
+      "id": "ereve_tino",
+      "avoid": 0,
+      "accuracy": 20,
+      "def": 0,
+      "mdef": 0,
+      "undead": false,
+      "mp": 0,
+      "combatSource": "暫定：經典 v83，Artale 查不到",
+      "elements": {},
+      "drops": [
+        {
+          "id": "mat_e36ef03a550f",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "mat_14a829f066c2",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        }
+      ]
+    },
+    "ereve_tiv": {
+      "name": "提布",
+      "englishName": "Tiv",
+      "level": 3,
+      "hp": 25,
+      "exp": 7,
+      "attack": 5,
+      "mesos": [
+        10,
+        15
+      ],
+      "drop": "mat_e36ef03a550f",
+      "dropRate": 0.007,
+      "source": "暫定：經典 v83，Artale 查不到",
+      "id": "ereve_tiv",
+      "avoid": 0,
+      "accuracy": 30,
+      "def": 0,
+      "mdef": 0,
+      "undead": false,
+      "mp": 0,
+      "combatSource": "暫定：經典 v83，Artale 查不到",
+      "elements": {},
+      "drops": [
+        {
+          "id": "mat_e36ef03a550f",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "red_potion",
+          "chance": 0.04,
+          "source": "暫定：經典 v83，Artale 查不到"
+        }
+      ]
+    },
+    "ereve_timu": {
+      "name": "提姆",
+      "englishName": "Timu",
+      "level": 5,
+      "hp": 45,
+      "exp": 9,
+      "attack": 8,
+      "mesos": [
+        35,
+        52
+      ],
+      "drop": "mat_e36ef03a550f",
+      "dropRate": 0.007,
+      "source": "暫定：經典 v83，Artale 查不到",
+      "id": "ereve_timu",
+      "avoid": 0,
+      "accuracy": 35,
+      "def": 3,
+      "mdef": 10,
+      "undead": false,
+      "mp": 0,
+      "combatSource": "暫定：經典 v83，Artale 查不到",
+      "elements": {},
+      "drops": [
+        {
+          "id": "mat_e36ef03a550f",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "red_potion",
+          "chance": 0.04,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "mat_f2a17a429486",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "mat_8fadcff9fc00",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "eq_764df098cf00",
+          "chance": 0.00007000000000000001,
+          "source": "暫定：經典 v83，Artale 查不到"
+        }
+      ]
+    },
+    "ereve_tiru": {
+      "name": "提魯",
+      "englishName": "Tiru",
+      "level": 7,
+      "hp": 70,
+      "exp": 16,
+      "attack": 12,
+      "mesos": [
+        38,
+        55
+      ],
+      "drop": "mat_e36ef03a550f",
+      "dropRate": 0.007,
+      "source": "暫定：經典 v83，Artale 查不到",
+      "id": "ereve_tiru",
+      "avoid": 0,
+      "accuracy": 40,
+      "def": 5,
+      "mdef": 20,
+      "undead": false,
+      "mp": 0,
+      "combatSource": "暫定：經典 v83，Artale 查不到",
+      "elements": {},
+      "drops": [
+        {
+          "id": "mat_e36ef03a550f",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "red_potion",
+          "chance": 0.04,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "mat_d14bad1b96be",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        }
+      ]
+    },
+    "ereve_tiguru": {
+      "name": "提古爾",
+      "englishName": "Tiguru",
+      "level": 9,
+      "hp": 100,
+      "exp": 19,
+      "attack": 14,
+      "mesos": [
+        40,
+        59
+      ],
+      "drop": "mat_e36ef03a550f",
+      "dropRate": 0.007,
+      "source": "暫定：經典 v83，Artale 查不到",
+      "id": "ereve_tiguru",
+      "avoid": 1,
+      "accuracy": 40,
+      "def": 10,
+      "mdef": 15,
+      "undead": false,
+      "mp": 0,
+      "combatSource": "暫定：經典 v83，Artale 查不到",
+      "elements": {},
+      "drops": [
+        {
+          "id": "mat_e36ef03a550f",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "red_potion",
+          "chance": 0.04,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "mat_ef9c3c22e32a",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
+        },
+        {
+          "id": "mat_cbff226167f7",
+          "chance": 0.007,
+          "source": "暫定：經典 v83，Artale 查不到"
         }
       ]
     },
@@ -57497,6 +58431,22 @@
         {
           "id": "book_rapid_fire_20",
           "chance": 0.04
+        },
+        {
+          "id": "book_dw_guardian_armor_30",
+          "chance": 0.04
+        },
+        {
+          "id": "book_bw_fire_walk_20",
+          "chance": 0.04
+        },
+        {
+          "id": "book_bw_fire_curtain_20",
+          "chance": 0.04
+        },
+        {
+          "id": "book_tb_whale_30",
+          "chance": 0.04
         }
       ],
       "mesoBag": [
@@ -57898,6 +58848,14 @@
         {
           "id": "book_battleship_cannon_30",
           "chance": 0.04
+        },
+        {
+          "id": "book_nw_evasion_30",
+          "chance": 0.04
+        },
+        {
+          "id": "book_tb_thunder_will_20",
+          "chance": 0.04
         }
       ],
       "mesoBag": [
@@ -58015,6 +58973,18 @@
         {
           "id": "book_barrage_20",
           "chance": 0.04
+        },
+        {
+          "id": "book_nw_evasion_30",
+          "chance": 0.04
+        },
+        {
+          "id": "book_tb_lightning_fist_20",
+          "chance": 0.04
+        },
+        {
+          "id": "book_tb_flash_20",
+          "chance": 0.04
         }
       ],
       "mesoBag": [
@@ -58107,6 +59077,10 @@
         },
         {
           "id": "book_energy_orb_20",
+          "chance": 0.04
+        },
+        {
+          "id": "book_dw_guardian_armor_30",
           "chance": 0.04
         }
       ],
@@ -58235,6 +59209,14 @@
         },
         {
           "id": "book_battleship_torpedo_30",
+          "chance": 0.04
+        },
+        {
+          "id": "book_bw_fire_walk_30",
+          "chance": 0.04
+        },
+        {
+          "id": "book_bw_fire_curtain_30",
           "chance": 0.04
         }
       ],
@@ -59636,6 +60618,10 @@
       "job": "warrior",
       "tier": 1,
       "kind": "passive",
+      "jobs": [
+        "warrior",
+        "dawn_warrior_1"
+      ],
       "weapons": [],
       "maxLevel": 16,
       "firstMp": 0,
@@ -59648,6 +60634,10 @@
       "job": "warrior",
       "tier": 1,
       "kind": "passive",
+      "jobs": [
+        "warrior",
+        "dawn_warrior_1"
+      ],
       "weapons": [],
       "maxLevel": 10,
       "firstMp": 0,
@@ -59817,6 +60807,10 @@
       "job": "bowman",
       "tier": 1,
       "kind": "passive",
+      "jobs": [
+        "bowman",
+        "wind_archer_1"
+      ],
       "weapons": [],
       "maxLevel": 16,
       "firstMp": 0,
@@ -59829,6 +60823,10 @@
       "job": "bowman",
       "tier": 1,
       "kind": "passive",
+      "jobs": [
+        "bowman",
+        "wind_archer_1"
+      ],
       "weapons": [],
       "maxLevel": 8,
       "firstMp": 0,
@@ -59974,6 +60972,10 @@
       "name": "雙飛斬",
       "job": "thief",
       "tier": 1,
+      "jobs": [
+        "thief",
+        "night_walker_1"
+      ],
       "weapons": [
         "claw"
       ],
@@ -59990,6 +60992,10 @@
       "job": "pirate",
       "tier": 1,
       "kind": "passive",
+      "jobs": [
+        "pirate",
+        "thunder_breaker_1"
+      ],
       "weapons": [],
       "maxLevel": 20,
       "firstMp": 0,
@@ -60001,6 +61007,10 @@
       "name": "衝擊拳",
       "job": "pirate",
       "tier": 1,
+      "jobs": [
+        "pirate",
+        "thunder_breaker_1"
+      ],
       "weapons": [
         "knuckle"
       ],
@@ -60016,6 +61026,10 @@
       "name": "旋風斬",
       "job": "pirate",
       "tier": 1,
+      "jobs": [
+        "pirate",
+        "thunder_breaker_1"
+      ],
       "weapons": [
         "knuckle"
       ],
@@ -60049,6 +61063,10 @@
       "job": "pirate",
       "tier": 1,
       "kind": "support",
+      "jobs": [
+        "pirate",
+        "thunder_breaker_1"
+      ],
       "weapons": [],
       "maxLevel": 10,
       "duration": 150,
@@ -60438,7 +61456,8 @@
       "jobs": [
         "fire_poison",
         "ice_lightning",
-        "cleric"
+        "cleric",
+        "blaze_wizard_2"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -60638,7 +61657,8 @@
       "tier": 2,
       "kind": "passive",
       "jobs": [
-        "hunter"
+        "hunter",
+        "wind_archer_2"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -60819,7 +61839,8 @@
       "tier": 2,
       "kind": "passive",
       "jobs": [
-        "assassin"
+        "assassin",
+        "night_walker_2"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -60834,7 +61855,8 @@
       "tier": 2,
       "kind": "passive",
       "jobs": [
-        "assassin"
+        "assassin",
+        "night_walker_2"
       ],
       "weapons": [],
       "maxLevel": 30,
@@ -60989,7 +62011,8 @@
       "kind": "support",
       "jobs": [
         "assassin",
-        "bandit"
+        "bandit",
+        "night_walker_2"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -61248,7 +62271,8 @@
       "kind": "passive",
       "jobs": [
         "crusader",
-        "white_knight"
+        "white_knight",
+        "dawn_warrior_3"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -61630,7 +62654,8 @@
       "kind": "support",
       "jobs": [
         "fp_mage",
-        "il_mage"
+        "il_mage",
+        "blaze_wizard_3"
       ],
       "weapons": [],
       "maxLevel": 30,
@@ -61923,7 +62948,8 @@
       "kind": "passive",
       "jobs": [
         "ranger",
-        "sniper"
+        "sniper",
+        "wind_archer_3"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -61939,7 +62965,8 @@
       "kind": "passive",
       "jobs": [
         "ranger",
-        "sniper"
+        "sniper",
+        "wind_archer_3"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -61955,7 +62982,8 @@
       "kind": "support",
       "jobs": [
         "ranger",
-        "sniper"
+        "sniper",
+        "wind_archer_3"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -62033,7 +63061,8 @@
       "tier": 3,
       "jobs": [
         "ranger",
-        "sniper"
+        "sniper",
+        "wind_archer_3"
       ],
       "weapons": [
         "bow"
@@ -62115,7 +63144,8 @@
       "tier": 3,
       "kind": "passive",
       "jobs": [
-        "hermit"
+        "hermit",
+        "night_walker_3"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -62162,7 +63192,8 @@
       "tier": 3,
       "kind": "debuff",
       "jobs": [
-        "hermit"
+        "hermit",
+        "night_walker_3"
       ],
       "weapons": [],
       "maxLevel": 20,
@@ -62610,7 +63641,12 @@
         "bowmaster",
         "marksman",
         "night_lord",
-        "shadower"
+        "shadower",
+        "dawn_warrior_4",
+        "blaze_wizard_4",
+        "wind_archer_4",
+        "night_walker_4",
+        "thunder_breaker_4"
       ],
       "weapons": [],
       "maxLevel": 1,
@@ -62696,7 +63732,8 @@
       "jobs": [
         "hero",
         "paladin",
-        "dark_knight"
+        "dark_knight",
+        "dawn_warrior_4"
       ],
       "weapons": [],
       "maxLevel": 30,
@@ -63162,7 +64199,8 @@
       "job": "fp_archmage",
       "tier": 4,
       "jobs": [
-        "fp_archmage"
+        "fp_archmage",
+        "blaze_wizard_4"
       ],
       "weapons": [
         "wand"
@@ -63179,7 +64217,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
-      "description": "火屬性，一次打 6 隻（原作 15 隻、施放 3 秒，文字版不算施放時間）"
+      "description": "火屬性，一次打 6 隻（原作 15 隻、施放 3 秒，文字版不算施放時間；烈焰巫師打中會燃燒 10 秒）"
     },
     {
       "id": "ice_demon",
@@ -63449,7 +64487,8 @@
       "tier": 4,
       "kind": "passive",
       "jobs": [
-        "bowmaster"
+        "bowmaster",
+        "wind_archer_4"
       ],
       "weapons": [],
       "maxLevel": 30,
@@ -64441,9 +65480,1892 @@
         "30": "無（最高 20）"
       },
       "description": "攻擊速度再 +2 段（和快速系列疊加），持續 300 秒（Lv.1 經典）"
+    },
+    {
+      "id": "dw_soul",
+      "name": "靈魂",
+      "job": "dawn_warrior_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 11,
+      "maxMp": 20,
+      "description": "召喚精靈：每回合跟著打一下（精靈攻擊力 40，文字版每回合追加 20% 傷害）、物防魔防 +25，持續 300 秒"
+    },
+    {
+      "id": "dw_iron_body",
+      "name": "自身強化",
+      "job": "dawn_warrior_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 8,
+      "maxMp": 15,
+      "description": "物理防禦 +40、移動速度 +10，持續 300 秒"
+    },
+    {
+      "id": "dw_power_strike",
+      "name": "魔天一擊",
+      "job": "dawn_warrior_1",
+      "tier": 1,
+      "jobs": [
+        "dawn_warrior_1"
+      ],
+      "weapons": [
+        "sword"
+      ],
+      "maxLevel": 20,
+      "hits": 1,
+      "firstPercent": 165,
+      "maxPercent": 260,
+      "firstMp": 5,
+      "maxMp": 12
+    },
+    {
+      "id": "dw_slash_blast",
+      "name": "劍氣縱橫",
+      "job": "dawn_warrior_1",
+      "tier": 1,
+      "jobs": [
+        "dawn_warrior_1"
+      ],
+      "weapons": [
+        "sword"
+      ],
+      "maxLevel": 20,
+      "hits": 1,
+      "firstPercent": 72,
+      "maxPercent": 130,
+      "targets": 6,
+      "firstMp": 6,
+      "maxMp": 14,
+      "firstHp": 8,
+      "maxHp": 16,
+      "prerequisite": {
+        "dw_power_strike": 1
+      },
+      "description": "周圍一次打 6 隻"
+    },
+    {
+      "id": "dw_sword_mastery",
+      "name": "精準之劍",
+      "job": "dawn_warrior_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "劍熟練度 60%、命中 +20"
+    },
+    {
+      "id": "dw_sword_booster",
+      "name": "快速之劍",
+      "job": "dawn_warrior_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 29,
+      "maxMp": 10,
+      "firstHp": 29,
+      "maxHp": 10,
+      "prerequisite": {
+        "dw_sword_mastery": 5
+      },
+      "description": "攻擊速度 +2 段（每下更快），持續 300 秒"
+    },
+    {
+      "id": "dw_final_attack",
+      "name": "終極攻擊",
+      "job": "dawn_warrior_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_2"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "dw_sword_mastery": 3
+      },
+      "description": "攻擊後 60% 機率追加一擊 250%（打多隻時每隻 150%）（同一批目標）"
+    },
+    {
+      "id": "dw_soul_guard",
+      "name": "靈魂守護者",
+      "job": "dawn_warrior_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 7,
+      "maxMp": 13,
+      "description": "受到傷害的 10% 改由 MP 抵擋（MP 不足由 HP 承擔），持續 300 秒"
+    },
+    {
+      "id": "dw_soul_blade",
+      "name": "靈魂之刃",
+      "job": "dawn_warrior_2",
+      "tier": 2,
+      "jobs": [
+        "dawn_warrior_2"
+      ],
+      "weapons": [
+        "sword"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 95,
+      "maxPercent": 180,
+      "targets": 6,
+      "firstMp": 10,
+      "maxMp": 22,
+      "description": "一次打 6 隻"
+    },
+    {
+      "id": "dw_soul_rush",
+      "name": "靈魂迅移",
+      "job": "dawn_warrior_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_2"
+      ],
+      "weapons": [],
+      "maxLevel": 10,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "找怪時間 -20%（文字版移動換算）"
+    },
+    {
+      "id": "dw_physical_training",
+      "name": "體能訓練",
+      "job": "dawn_warrior_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "物理防禦 +70（常駐）"
+    },
+    {
+      "id": "dw_soul_link",
+      "name": "靈體同化",
+      "job": "dawn_warrior_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "dw_soul_guard": 20
+      },
+      "description": "靈魂守護者改由 MP 抵擋的比例再 +10%，抵擋時扣的 MP -50%"
+    },
+    {
+      "id": "dw_advanced_soul",
+      "name": "進階靈魂",
+      "job": "dawn_warrior_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_3"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "靈魂不再召喚，改成出手後 70% 機率追加一擊 75%（野王、突襲王不觸發；不消耗召喚石）"
+    },
+    {
+      "id": "dw_soul_combo",
+      "name": "靈魂鬥氣",
+      "job": "dawn_warrior_3",
+      "tier": 3,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_3"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "duration": 300,
+      "firstMp": 25,
+      "maxMp": 35,
+      "description": "傷害 ×1.6（文字版常駐鬥氣全滿，不算累積），持續 300 秒"
+    },
+    {
+      "id": "dw_soul_slash",
+      "name": "靈魂斬",
+      "job": "dawn_warrior_3",
+      "tier": 3,
+      "jobs": [
+        "dawn_warrior_3"
+      ],
+      "weapons": [
+        "sword"
+      ],
+      "maxLevel": 30,
+      "hits": 2,
+      "firstPercent": 88,
+      "maxPercent": 170,
+      "targets": 2,
+      "firstMp": 12,
+      "maxMp": 24,
+      "description": "一次打 2 隻，每隻 2 下"
+    },
+    {
+      "id": "dw_soul_charge",
+      "name": "靈魂屬性",
+      "job": "dawn_warrior_3",
+      "tier": 3,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 25,
+      "maxMp": 35,
+      "description": "劍附加聖屬性，傷害 120%，持續 300 秒"
+    },
+    {
+      "id": "cygnus_knight",
+      "name": "西格諾斯騎士",
+      "job": "dawn_warrior_4",
+      "tier": 4,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_4",
+        "blaze_wizard_4",
+        "wind_archer_4",
+        "night_walker_4",
+        "thunder_breaker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "duration": 900,
+      "firstMp": 10,
+      "maxMp": 40,
+      "masterLevel": 10,
+      "books": {
+        "20": "闇黑龍王",
+        "30": "未找到"
+      },
+      "description": "自己與隊友 STR、DEX、INT、LUK 各 +15%（只算自己配的能力值，不含裝備），持續 900 秒（跟楓葉祝福算同一種，不疊加）"
+    },
+    {
+      "id": "dw_soul_echo",
+      "name": "靈魂迴響",
+      "job": "dawn_warrior_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "dw_advanced_soul": 10
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "幼龍守護者",
+        "30": "困難拉圖斯、化石龍長老"
+      },
+      "description": "所有攻擊傷害 +20%（迴響 20 層，每層 +1%；文字版常駐滿層）"
+    },
+    {
+      "id": "dw_guardian_armor",
+      "name": "守護者之甲",
+      "job": "dawn_warrior_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "dawn_warrior_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "化石龍長老",
+        "30": "噴火龍、利里諾斯"
+      },
+      "description": "被打時 60% 機率把那下傷害的 200% 反彈給怪物（一次最多怪物 HP 10%）"
+    },
+    {
+      "id": "dw_soul_driver",
+      "name": "靈魂突刺",
+      "job": "dawn_warrior_4",
+      "tier": 4,
+      "jobs": [
+        "dawn_warrior_4"
+      ],
+      "weapons": [
+        "sword"
+      ],
+      "maxLevel": 30,
+      "hits": 2,
+      "firstPercent": 72,
+      "maxPercent": 144,
+      "targets": 6,
+      "firstMp": 75,
+      "maxMp": 175,
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔",
+        "30": "闇黑龍王"
+      },
+      "description": "一次打 6 隻，每隻 2 下（原作最多 8 隻、每隻 4 下；文字版最多 6 隻、平衡調整成 2 下）"
+    },
+    {
+      "id": "dw_brave_slash",
+      "name": "英勇狂斬",
+      "job": "dawn_warrior_4",
+      "tier": 4,
+      "jobs": [
+        "dawn_warrior_4"
+      ],
+      "weapons": [
+        "sword"
+      ],
+      "maxLevel": 30,
+      "hits": 3,
+      "firstPercent": 116,
+      "maxPercent": 160,
+      "firstMp": 20,
+      "maxMp": 35,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、雙刀龍戰士",
+        "30": "海怒斯"
+      },
+      "description": "單體 3 下（MP 文字版暫定）"
+    },
+    {
+      "id": "dw_soul_sword",
+      "name": "魂之劍",
+      "job": "dawn_warrior_4",
+      "tier": 4,
+      "kind": "support",
+      "jobs": [
+        "dawn_warrior_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "duration": 300,
+      "firstMp": 20,
+      "maxMp": 40,
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
+        "30": "殘暴炎魔、海怒斯、化石龍長老"
+      },
+      "description": "自己與隊友的聖屬性攻擊傷害 +10%，持續 300 秒（同地圖隊友、分身輔助也吃得到）"
+    },
+    {
+      "id": "bw_mana_purify",
+      "name": "魔力淨化",
+      "job": "blaze_wizard_1",
+      "tier": 1,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_1"
+      ],
+      "weapons": [],
+      "maxLevel": 16,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "每 10 秒回復 MP（1.6×角色等級＋3，戰鬥中也有效）"
+    },
+    {
+      "id": "bw_max_mp",
+      "name": "魔力擴展",
+      "job": "blaze_wizard_1",
+      "tier": 1,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_1"
+      ],
+      "weapons": [],
+      "maxLevel": 10,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "bw_mana_purify": 5
+      },
+      "description": "此後每次升級額外增加最大 MP 40"
+    },
+    {
+      "id": "bw_magic_guard",
+      "name": "魔心防禦",
+      "job": "blaze_wizard_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 360,
+      "firstMp": 6,
+      "maxMp": 12,
+      "description": "受到傷害的 80% 改由 MP 抵擋（MP 不足由 HP 承擔），持續 360 秒"
+    },
+    {
+      "id": "bw_magic_armor",
+      "name": "魔力之盾",
+      "job": "blaze_wizard_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 8,
+      "maxMp": 16,
+      "prerequisite": {
+        "bw_magic_guard": 3
+      },
+      "description": "物理防禦 +40，持續 300 秒"
+    },
+    {
+      "id": "bw_fire_spirit",
+      "name": "火牢術",
+      "job": "blaze_wizard_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 11,
+      "maxMp": 20,
+      "description": "召喚火精靈：每回合跟著打一下火屬性魔法（基礎攻擊力 20）、物防魔防 +25，持續 300 秒；學會烈焰智慧後 80% 機率燃燒 20 秒"
+    },
+    {
+      "id": "bw_magic_claw",
+      "name": "魔力爪",
+      "job": "blaze_wizard_1",
+      "tier": 1,
+      "jobs": [
+        "blaze_wizard_1"
+      ],
+      "weapons": [
+        "wand"
+      ],
+      "maxLevel": 20,
+      "hits": 2,
+      "firstPercent": 55,
+      "maxPercent": 200,
+      "firstMp": 10,
+      "maxMp": 20,
+      "description": "火屬性，2 下；學會烈焰智慧後 80% 機率燃燒 20 秒"
+    },
+    {
+      "id": "bw_flame_wisdom",
+      "name": "烈焰智慧",
+      "job": "blaze_wizard_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "火屬性攻擊能讓怪燃燒：燃燒每秒造成魔法傷害（燃燒基礎攻擊力 2.5，倍率 12.5%；野王、突襲王也有效，不會燒死）"
+    },
+    {
+      "id": "bw_meditation",
+      "name": "精神強力",
+      "job": "blaze_wizard_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 10,
+      "maxMp": 20,
+      "description": "自己與隊友魔法攻擊 +20，持續 300 秒（跟精神強化算同一種，不疊加）"
+    },
+    {
+      "id": "bw_element_reset",
+      "name": "自然力重置",
+      "job": "blaze_wizard_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "bw_flame_wisdom": 5
+      },
+      "description": "打火屬性有抗性的怪時，魔法自動改成無屬性（文字版：學了就自動生效）"
+    },
+    {
+      "id": "bw_flame_arrow",
+      "name": "烈焰箭",
+      "job": "blaze_wizard_2",
+      "tier": 2,
+      "jobs": [
+        "blaze_wizard_2"
+      ],
+      "weapons": [
+        "wand"
+      ],
+      "maxLevel": 20,
+      "hits": 1,
+      "firstPercent": 85,
+      "maxPercent": 375,
+      "targets": 3,
+      "firstMp": 10,
+      "maxMp": 22,
+      "description": "火屬性，貫穿 3 隻；學會烈焰智慧後 80% 機率燃燒 20 秒"
+    },
+    {
+      "id": "bw_fire_pillar",
+      "name": "火柱",
+      "job": "blaze_wizard_2",
+      "tier": 2,
+      "jobs": [
+        "blaze_wizard_2"
+      ],
+      "weapons": [
+        "wand"
+      ],
+      "maxLevel": 20,
+      "hits": 1,
+      "firstPercent": 210,
+      "maxPercent": 400,
+      "targets": 3,
+      "firstMp": 14,
+      "maxMp": 30,
+      "description": "火屬性，周圍一次打 3 隻；打燃燒中的怪 40% 機率爆擊"
+    },
+    {
+      "id": "bw_spell_booster",
+      "name": "極速詠唱",
+      "job": "blaze_wizard_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 53,
+      "maxMp": 25,
+      "firstHp": 58,
+      "maxHp": 30,
+      "description": "施法速度 +2 段，持續 300 秒"
+    },
+    {
+      "id": "bw_flame_mastery",
+      "name": "烈焰精通",
+      "job": "blaze_wizard_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "bw_flame_wisdom": 20
+      },
+      "description": "火屬性傷害 +10%，燃燒基礎攻擊力提高到 12"
+    },
+    {
+      "id": "bw_flame_resistance",
+      "name": "烈焰抵抗",
+      "job": "blaze_wizard_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "受到的魔法攻擊傷害 -37.5%（原作：火屬性抗性 75%）"
+    },
+    {
+      "id": "bw_flame_absorb",
+      "name": "烈焰吸收",
+      "job": "blaze_wizard_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "自己造成的燃燒傷害 4% 回成 HP"
+    },
+    {
+      "id": "bw_seal",
+      "name": "魔法封印",
+      "job": "blaze_wizard_3",
+      "tier": 3,
+      "kind": "debuff",
+      "jobs": [
+        "blaze_wizard_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 12,
+      "maxMp": 30,
+      "prerequisite": {
+        "element_amplification": 3
+      },
+      "description": "這批怪物 95% 機率被封印、物防魔防 -40%（文字版每場取平均：各 -38%，野王也有效）"
+    },
+    {
+      "id": "bw_fire_barrier",
+      "name": "火牢術屏障",
+      "job": "blaze_wizard_3",
+      "tier": 3,
+      "jobs": [
+        "blaze_wizard_3"
+      ],
+      "weapons": [
+        "wand"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 40,
+      "maxPercent": 113,
+      "targets": 6,
+      "firstMp": 20,
+      "maxMp": 40,
+      "prerequisite": {
+        "bw_flame_mastery": 1
+      },
+      "description": "火屬性，一次打 6 隻；屏障 40 秒持續傷害（文字版：之後每回合追加施放那下的 200%，不會打死）；學會烈焰智慧後 100% 機率燃燒 40 秒"
+    },
+    {
+      "id": "bw_flame_breath",
+      "name": "火焰吐息",
+      "job": "blaze_wizard_3",
+      "tier": 3,
+      "jobs": [
+        "blaze_wizard_3"
+      ],
+      "weapons": [
+        "wand"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 183,
+      "maxPercent": 350,
+      "targets": 6,
+      "firstMp": 21,
+      "maxMp": 45,
+      "description": "火屬性，一次打 6 隻；學會烈焰智慧後 70% 機率燃燒 10 秒"
+    },
+    {
+      "id": "bw_flame_truth",
+      "name": "烈焰真理",
+      "job": "blaze_wizard_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_4"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "拉圖斯",
+        "30": "無（最高 20）"
+      },
+      "description": "火屬性魔法熟練度 +10%；燃燒 30% 機率爆擊（召喚獸、火牢術屏障的熟練度不加）"
+    },
+    {
+      "id": "bw_fire_walk",
+      "name": "火步行",
+      "job": "blaze_wizard_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "噴火龍、雙刀龍戰士",
+        "30": "拉圖斯、萊伊卡"
+      },
+      "description": "每場戰鬥開頭對這批怪放一次火（基礎攻擊力 80，火屬性）；學會烈焰智慧後 100% 機率燃燒 20 秒（文字版換算：原作瞬間移動時留下火焰；要學會瞬間移動）"
+    },
+    {
+      "id": "bw_book_of_fire",
+      "name": "火之書",
+      "job": "blaze_wizard_4",
+      "tier": 4,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "duration": 40,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "拉圖斯",
+        "30": "海怒斯、殘暴炎魔"
+      },
+      "description": "自己與隊友最終傷害 +20%，持續 40 秒，冷卻 420 秒（不消耗魔法石；分身輔助時常駐）"
+    },
+    {
+      "id": "bw_fire_storm",
+      "name": "火風暴",
+      "job": "blaze_wizard_4",
+      "tier": 4,
+      "jobs": [
+        "blaze_wizard_4"
+      ],
+      "weapons": [
+        "wand"
+      ],
+      "maxLevel": 30,
+      "hits": 2,
+      "firstPercent": 331,
+      "maxPercent": 913,
+      "targets": 6,
+      "firstMp": 20,
+      "maxMp": 40,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、黑翼龍",
+        "30": "海怒斯"
+      },
+      "description": "火屬性，一次打 6 隻，每隻 2 下（MP 文字版暫定）；學會烈焰智慧後 100% 機率燃燒 5 秒"
+    },
+    {
+      "id": "bw_fire_curtain",
+      "name": "火幕",
+      "job": "blaze_wizard_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "blaze_wizard_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "噴火龍、雙刀龍戰士",
+        "30": "拉圖斯、萊伊卡"
+      },
+      "description": "燃燒基礎攻擊力提高到 48；火牢術屏障 50% 機率爆擊、爆擊傷害 250%（文字版換算成屏障持續傷害的期望值）"
+    },
+    {
+      "id": "bw_ifrit",
+      "name": "烈焰水靈",
+      "job": "blaze_wizard_4",
+      "tier": 4,
+      "kind": "support",
+      "jobs": [
+        "blaze_wizard_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "duration": 300,
+      "firstMp": 13,
+      "maxMp": 100,
+      "prerequisite": {
+        "bw_fire_spirit": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "幼年龍",
+        "30": "困難拉圖斯"
+      },
+      "description": "召喚烈焰水靈，火屬性魔法攻擊力 200，打中的怪燃燒 20 秒，持續 300 秒（文字版：每回合追加一次魔法攻擊；不消耗召喚石）"
+    },
+    {
+      "id": "wa_critical_shot",
+      "name": "霸王箭",
+      "job": "wind_archer_1",
+      "tier": 1,
+      "kind": "passive",
+      "jobs": [
+        "wind_archer_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "弓攻擊爆擊率 40%，爆擊時傷害 200%"
+    },
+    {
+      "id": "wa_focus",
+      "name": "集中術",
+      "job": "wind_archer_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "wind_archer_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 8,
+      "maxMp": 16,
+      "description": "命中 +20、迴避 +20，持續 300 秒"
+    },
+    {
+      "id": "wa_storm_spirit",
+      "name": "暴風",
+      "job": "wind_archer_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "wind_archer_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 11,
+      "maxMp": 20,
+      "description": "召喚精靈：每回合跟著打一下（精靈攻擊力 40，文字版每回合追加 20% 傷害）、物防魔防 +25，持續 300 秒"
+    },
+    {
+      "id": "wa_double_shot",
+      "name": "二連箭",
+      "job": "wind_archer_1",
+      "tier": 1,
+      "jobs": [
+        "wind_archer_1"
+      ],
+      "weapons": [
+        "bow"
+      ],
+      "maxLevel": 20,
+      "hits": 2,
+      "firstPercent": 92,
+      "maxPercent": 130,
+      "firstMp": 10,
+      "maxMp": 15
+    },
+    {
+      "id": "wa_bow_booster",
+      "name": "快速之箭",
+      "job": "wind_archer_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "wind_archer_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 29,
+      "maxMp": 10,
+      "firstHp": 29,
+      "maxHp": 10,
+      "prerequisite": {
+        "bow_mastery": 5
+      },
+      "description": "攻擊速度 +2 段（每下更快），持續 300 秒"
+    },
+    {
+      "id": "wa_wind_walk",
+      "name": "風影漫步",
+      "job": "wind_archer_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "wind_archer_2"
+      ],
+      "weapons": [],
+      "maxLevel": 10,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "移動速度 +10（找怪更快）"
+    },
+    {
+      "id": "wa_final_attack",
+      "name": "終極攻擊",
+      "job": "wind_archer_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "wind_archer_2"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "bow_mastery": 3
+      },
+      "description": "攻擊後 60% 機率追加一擊 250%（同一批目標）"
+    },
+    {
+      "id": "wa_soul_arrow",
+      "name": "無形之箭",
+      "job": "wind_archer_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "wind_archer_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 11,
+      "maxMp": 20,
+      "prerequisite": {
+        "wa_bow_booster": 5
+      },
+      "description": "攻擊無視怪物物防 4%，持續 300 秒"
+    },
+    {
+      "id": "wa_storm_shot",
+      "name": "暴風射擊",
+      "job": "wind_archer_2",
+      "tier": 2,
+      "jobs": [
+        "wind_archer_2"
+      ],
+      "weapons": [
+        "bow"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 65,
+      "maxPercent": 130,
+      "targets": 6,
+      "firstMp": 10,
+      "maxMp": 24,
+      "description": "一次打 6 隻（擊退文字版不算）"
+    },
+    {
+      "id": "wa_alpha_eye",
+      "name": "阿爾法之眼",
+      "job": "wind_archer_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "wind_archer_3"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "阿爾法狀態下無視怪物物防 10%（原作每 100 距離，文字版取 100）"
+    },
+    {
+      "id": "wa_alpha",
+      "name": "阿爾法",
+      "job": "wind_archer_3",
+      "tier": 3,
+      "kind": "support",
+      "jobs": [
+        "wind_archer_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 25,
+      "maxMp": 70,
+      "description": "物防、魔防 +50，持續 300 秒；開著才能用疾風光速神弩、疾風掃射（不消耗召喚石）"
+    },
+    {
+      "id": "wa_arrow_rain",
+      "name": "箭雨",
+      "job": "wind_archer_3",
+      "tier": 3,
+      "jobs": [
+        "wind_archer_3"
+      ],
+      "weapons": [
+        "bow"
+      ],
+      "maxLevel": 20,
+      "hits": 1,
+      "firstPercent": 65,
+      "maxPercent": 160,
+      "targets": 6,
+      "firstMp": 18,
+      "maxMp": 28,
+      "description": "周圍一次打 6 隻，吃致命箭加成"
+    },
+    {
+      "id": "wa_feather",
+      "name": "身輕如羽",
+      "job": "wind_archer_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "wind_archer_4"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
+        "30": "無（最高 20）"
+      },
+      "description": "移動速度上限 +20（找怪更快）"
+    },
+    {
+      "id": "wa_wind_prayer",
+      "name": "風之祈禱",
+      "job": "wind_archer_4",
+      "tier": 4,
+      "kind": "support",
+      "jobs": [
+        "wind_archer_4"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 20,
+      "maxMp": 30,
+      "prerequisite": {
+        "wa_bow_booster": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
+        "30": "無（最高 20）"
+      },
+      "description": "自己攻擊速度再 +2 段（和快速之箭疊加，最快 2 段），持續 300 秒（只有自己）"
+    },
+    {
+      "id": "wa_advanced_storm",
+      "name": "進階暴風",
+      "job": "wind_archer_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "wind_archer_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "wa_storm_spirit": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔",
+        "30": "闇黑龍王"
+      },
+      "description": "暴風不再召喚，改成爆擊率 +10%、爆擊傷害 +30%；用疾風光速神弩、疾風掃射時阿爾法每 3 秒一起攻擊（文字版換算成這兩招傷害 +33.3%；不消耗召喚石）"
+    },
+    {
+      "id": "wa_gale_crossbow",
+      "name": "疾風光速神弩",
+      "job": "wind_archer_4",
+      "tier": 4,
+      "jobs": [
+        "wind_archer_4"
+      ],
+      "weapons": [
+        "bow"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 73,
+      "maxPercent": 424,
+      "targets": 6,
+      "firstMp": 18,
+      "maxMp": 38,
+      "prerequisite": {
+        "wa_alpha": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "幼龍保護者",
+        "30": "困難拉圖斯、拉圖斯"
+      },
+      "description": "一次打 6 隻；阿爾法開著才能用（MP 文字版暫定）"
+    },
+    {
+      "id": "wa_gale_barrage",
+      "name": "疾風掃射",
+      "job": "wind_archer_4",
+      "tier": 4,
+      "jobs": [
+        "wind_archer_4"
+      ],
+      "weapons": [
+        "bow"
+      ],
+      "maxLevel": 30,
+      "hits": 3,
+      "firstPercent": 211,
+      "maxPercent": 323,
+      "firstMp": 20,
+      "maxMp": 40,
+      "prerequisite": {
+        "wa_alpha": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "幼龍保護者",
+        "30": "困難拉圖斯、拉圖斯"
+      },
+      "description": "單體 3 下；阿爾法開著才能用（MP 文字版暫定）"
+    },
+    {
+      "id": "nw_dark_body",
+      "name": "幻體功",
+      "job": "night_walker_1",
+      "tier": 1,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "命中、迴避各 +20（數值查無，比照盜賊幻化術暫定）"
+    },
+    {
+      "id": "nw_keen_eyes",
+      "name": "鷹之眼",
+      "job": "night_walker_1",
+      "tier": 1,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_1"
+      ],
+      "weapons": [],
+      "maxLevel": 8,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "nw_dark_body": 3
+      },
+      "description": "拳套狩獵時受到的反擊 -20%"
+    },
+    {
+      "id": "nw_thunderbird",
+      "name": "黑暗雷鳥",
+      "job": "night_walker_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "night_walker_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 11,
+      "maxMp": 20,
+      "description": "召喚精靈：每回合跟著打一下（精靈攻擊力 40，文字版每回合追加 20% 傷害）、物防魔防 +25，持續 300 秒"
+    },
+    {
+      "id": "nw_dark_sight",
+      "name": "隱身術",
+      "job": "night_walker_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "night_walker_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 24,
+      "maxMp": 5,
+      "description": "受到的反擊傷害 -50%，持續 300 秒"
+    },
+    {
+      "id": "nw_claw_booster",
+      "name": "極速暗殺",
+      "job": "night_walker_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "night_walker_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 29,
+      "maxMp": 10,
+      "firstHp": 29,
+      "maxHp": 10,
+      "prerequisite": {
+        "claw_mastery": 5
+      },
+      "description": "攻擊速度 +2 段（每下更快），持續 300 秒"
+    },
+    {
+      "id": "nw_triple_throw",
+      "name": "三飛閃",
+      "job": "night_walker_2",
+      "tier": 2,
+      "jobs": [
+        "night_walker_2"
+      ],
+      "weapons": [
+        "claw"
+      ],
+      "maxLevel": 20,
+      "hits": 3,
+      "firstPercent": 54,
+      "maxPercent": 128,
+      "firstMp": 11,
+      "maxMp": 20,
+      "description": "單體 3 鏢（一般拳套公式）"
+    },
+    {
+      "id": "nw_vampire",
+      "name": "吸血",
+      "job": "night_walker_2",
+      "tier": 2,
+      "jobs": [
+        "night_walker_2"
+      ],
+      "weapons": [
+        "claw"
+      ],
+      "maxLevel": 20,
+      "hits": 4,
+      "firstPercent": 11,
+      "maxPercent": 30,
+      "targets": 6,
+      "firstMp": 10,
+      "maxMp": 28,
+      "description": "一次打 6 隻，每隻 4 下，傷害的 4% 回成 HP（一次最多最大 HP 一半）"
+    },
+    {
+      "id": "nw_shadow_bat",
+      "name": "暗影蝙蝠",
+      "job": "night_walker_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 40,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "nw_vampire": 20
+      },
+      "description": "用飛鏢技能時 30% 機率蝙蝠一起攻擊：3 隻各打一下 70%（模擬器 140%，文字版減半），分給這招打到的怪（目標比蝙蝠少時多的蝙蝠打第一隻；文字版常駐滿隻數，機率照決定 18）"
+    },
+    {
+      "id": "nw_avenger",
+      "name": "風魔手裏劍",
+      "job": "night_walker_3",
+      "tier": 3,
+      "jobs": [
+        "night_walker_3"
+      ],
+      "weapons": [
+        "claw"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 109,
+      "maxPercent": 306,
+      "targets": 6,
+      "firstMp": 16,
+      "maxMp": 30,
+      "description": "穿透 6 隻；出手快，約 0.6 秒一下（原作滿級 180%，文字版平衡調整 306%）"
+    },
+    {
+      "id": "nw_quad_throw",
+      "name": "四飛閃",
+      "job": "night_walker_3",
+      "tier": 3,
+      "jobs": [
+        "night_walker_3"
+      ],
+      "weapons": [
+        "claw"
+      ],
+      "maxLevel": 30,
+      "hits": 4,
+      "firstPercent": 86,
+      "maxPercent": 107,
+      "firstMp": 11,
+      "maxMp": 21,
+      "description": "單體 4 鏢，每鏢 107%"
+    },
+    {
+      "id": "nw_flash_jump",
+      "name": "二段跳",
+      "job": "night_walker_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "找怪時間 -20%（文字版移動換算）"
+    },
+    {
+      "id": "nw_throwing_expert",
+      "name": "投擲專家",
+      "job": "night_walker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
+        "30": "無（最高 20）"
+      },
+      "description": "拳套熟練度 60%、命中 +20（和精準暗器取高，不相加）"
+    },
+    {
+      "id": "nw_advanced_thunderbird",
+      "name": "進階黑暗雷鳥",
+      "job": "night_walker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "nw_thunderbird": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "化石龍",
+        "30": "困難拉圖斯"
+      },
+      "description": "黑暗雷鳥不再召喚，改成：蝙蝠爆擊率 +20%；擊倒時 60% 機率多一隻蝙蝠（文字版換算成蝙蝠平均多 0.6 隻）"
+    },
+    {
+      "id": "nw_bat_affinity",
+      "name": "蝙蝠交流",
+      "job": "night_walker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、維京、致命烏賊怪",
+        "30": "無（最高 20）"
+      },
+      "description": "暗影蝙蝠隻數上限 +3、蝙蝠傷害 +100%"
+    },
+    {
+      "id": "nw_evasion",
+      "name": "躲避",
+      "job": "night_walker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "night_walker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、黑翼龍",
+        "30": "海怒斯、寒霜冰龍、多多"
+      },
+      "description": "30% 機率完全閃過怪物的攻擊，閃過後下一次攻擊必定爆擊"
+    },
+    {
+      "id": "nw_poison_bomb",
+      "name": "毒炸彈",
+      "job": "night_walker_4",
+      "tier": 4,
+      "jobs": [
+        "night_walker_4"
+      ],
+      "weapons": [
+        "claw"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 104,
+      "maxPercent": 220,
+      "targets": 6,
+      "firstMp": 21,
+      "maxMp": 35,
+      "masterLevel": 10,
+      "books": {
+        "20": "化石龍",
+        "30": "困難拉圖斯"
+      },
+      "description": "一次打 6 隻，劇毒之後每回合扣這下傷害的 60%（野王、突襲王也有效，不會毒死）"
+    },
+    {
+      "id": "nw_quintuple_throw",
+      "name": "五連投擲",
+      "job": "night_walker_4",
+      "tier": 4,
+      "jobs": [
+        "night_walker_4"
+      ],
+      "weapons": [
+        "claw"
+      ],
+      "maxLevel": 30,
+      "hits": 5,
+      "firstPercent": 213,
+      "maxPercent": 316,
+      "firstMp": 21,
+      "maxMp": 36,
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔",
+        "30": "闇黑龍王"
+      },
+      "description": "單體 5 鏢，每鏢 316%"
+    },
+    {
+      "id": "tb_lightning",
+      "name": "閃電",
+      "job": "thunder_breaker_1",
+      "tier": 1,
+      "kind": "support",
+      "jobs": [
+        "thunder_breaker_1"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 11,
+      "maxMp": 20,
+      "description": "召喚精靈：每回合跟著打一下（精靈攻擊力 40，文字版每回合追加 20% 傷害，雷屬性）、物防魔防 +25，持續 300 秒"
+    },
+    {
+      "id": "tb_improve_maxhp",
+      "name": "生命擴展",
+      "job": "thunder_breaker_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_2"
+      ],
+      "weapons": [],
+      "maxLevel": 10,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "此後每次升級額外增加最大 HP 30（數值查無，比照打手體魄強健）"
+    },
+    {
+      "id": "tb_knuckle_mastery",
+      "name": "精通指虎",
+      "job": "thunder_breaker_2",
+      "tier": 2,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "指虎熟練度 60%、命中 +20"
+    },
+    {
+      "id": "tb_knuckle_booster",
+      "name": "致命快打",
+      "job": "thunder_breaker_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "thunder_breaker_2"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 29,
+      "maxMp": 10,
+      "firstHp": 29,
+      "maxHp": 10,
+      "prerequisite": {
+        "tb_knuckle_mastery": 5
+      },
+      "description": "攻擊速度 +2 段（每下更快），持續 300 秒"
+    },
+    {
+      "id": "tb_lightning_charge",
+      "name": "雷鳴",
+      "job": "thunder_breaker_2",
+      "tier": 2,
+      "kind": "support",
+      "jobs": [
+        "thunder_breaker_2"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "duration": 300,
+      "firstMp": 15,
+      "maxMp": 30,
+      "description": "指虎附加雷屬性，攻擊無視怪物物防 5%，持續 300 秒"
+    },
+    {
+      "id": "tb_tornado",
+      "name": "颶風飛擊",
+      "job": "thunder_breaker_2",
+      "tier": 2,
+      "jobs": [
+        "thunder_breaker_2"
+      ],
+      "weapons": [
+        "knuckle"
+      ],
+      "maxLevel": 30,
+      "hits": 2,
+      "firstPercent": 176,
+      "maxPercent": 290,
+      "firstMp": 18,
+      "maxMp": 24,
+      "description": "單體 2 下"
+    },
+    {
+      "id": "tb_corkscrew",
+      "name": "狂暴衝擊",
+      "job": "thunder_breaker_2",
+      "tier": 2,
+      "jobs": [
+        "thunder_breaker_2"
+      ],
+      "weapons": [
+        "knuckle"
+      ],
+      "maxLevel": 20,
+      "hits": 1,
+      "firstPercent": 129,
+      "maxPercent": 405,
+      "targets": 3,
+      "firstMp": 20,
+      "maxMp": 36,
+      "description": "一次打 3 隻（取蓄滿倍率；目標數文字版暫定）"
+    },
+    {
+      "id": "tb_atlas",
+      "name": "阿特拉斯",
+      "job": "thunder_breaker_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "受到的傷害 -10%"
+    },
+    {
+      "id": "tb_critical_punch",
+      "name": "衝壓暴擊",
+      "job": "thunder_breaker_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "指虎攻擊爆擊率 8%，爆擊時傷害 200%"
+    },
+    {
+      "id": "tb_lightning_mastery",
+      "name": "閃電精通",
+      "job": "thunder_breaker_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "屬性攻擊傷害 +10%（閃雷悍將的屬性是雷鳴的雷）"
+    },
+    {
+      "id": "tb_energy_drain",
+      "name": "魔力汲取",
+      "job": "thunder_breaker_3",
+      "tier": 3,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "description": "擊倒怪物時 40% 機率回 MP 20"
+    },
+    {
+      "id": "tb_spark",
+      "name": "閃光擊",
+      "job": "thunder_breaker_3",
+      "tier": 3,
+      "kind": "support",
+      "jobs": [
+        "thunder_breaker_3"
+      ],
+      "weapons": [],
+      "maxLevel": 20,
+      "duration": 300,
+      "firstMp": 20,
+      "maxMp": 40,
+      "prerequisite": {
+        "tb_lightning_charge": 30
+      },
+      "description": "每次出手追加一次雷擊 60%，打 3 隻，持續 300 秒"
+    },
+    {
+      "id": "tb_shock_strike",
+      "name": "閃電重擊",
+      "job": "thunder_breaker_3",
+      "tier": 3,
+      "jobs": [
+        "thunder_breaker_3"
+      ],
+      "weapons": [
+        "knuckle"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 267,
+      "maxPercent": 400,
+      "firstMp": 15,
+      "maxMp": 21,
+      "description": "單體"
+    },
+    {
+      "id": "tb_thunder_will",
+      "name": "雷霆意志",
+      "job": "thunder_breaker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "拉圖斯、寒霜冰龍、雙刀龍戰士、悔恨的守護兵",
+        "30": "殘暴炎魔、悔恨的守護兵"
+      },
+      "description": "打王（野王、突襲王）傷害 +20%（原作：不被擊退，比照格擋換算）"
+    },
+    {
+      "id": "tb_advanced_lightning",
+      "name": "進階閃電",
+      "job": "thunder_breaker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "prerequisite": {
+        "tb_lightning": 20
+      },
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、化石龍",
+        "30": "無（最高 20）"
+      },
+      "description": "閃電不再召喚，改成：閃光擊打 6 隻、傷害再 +30 個百分點"
+    },
+    {
+      "id": "tb_lightning_fist",
+      "name": "閃電疾拳",
+      "job": "thunder_breaker_4",
+      "tier": 4,
+      "jobs": [
+        "thunder_breaker_4"
+      ],
+      "weapons": [
+        "knuckle"
+      ],
+      "maxLevel": 30,
+      "hits": 6,
+      "firstPercent": 192,
+      "maxPercent": 250,
+      "firstMp": 4,
+      "maxMp": 6,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、多多、藍色雙角龍",
+        "30": "拉圖斯"
+      },
+      "description": "單體 6 下"
+    },
+    {
+      "id": "tb_whale",
+      "name": "鯨噬",
+      "job": "thunder_breaker_4",
+      "tier": 4,
+      "jobs": [
+        "thunder_breaker_4"
+      ],
+      "weapons": [
+        "knuckle"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 253,
+      "maxPercent": 745,
+      "targets": 6,
+      "firstMp": 21,
+      "maxMp": 35,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、維京",
+        "30": "噴火龍、烏賊怪"
+      },
+      "description": "一次打 6 隻（MP 文字版暫定）"
+    },
+    {
+      "id": "tb_flash",
+      "name": "閃光",
+      "job": "thunder_breaker_4",
+      "tier": 4,
+      "jobs": [
+        "thunder_breaker_4"
+      ],
+      "weapons": [
+        "knuckle"
+      ],
+      "maxLevel": 30,
+      "hits": 1,
+      "firstPercent": 46,
+      "maxPercent": 56,
+      "firstMp": 16,
+      "maxMp": 9,
+      "masterLevel": 10,
+      "books": {
+        "20": "海怒斯、多多、藍色雙角龍",
+        "30": "拉圖斯"
+      },
+      "description": "衝刺突襲，單體 1 下（決定 18）"
+    },
+    {
+      "id": "tb_lightning_body",
+      "name": "閃電之軀",
+      "job": "thunder_breaker_4",
+      "tier": 4,
+      "kind": "passive",
+      "jobs": [
+        "thunder_breaker_4"
+      ],
+      "weapons": [],
+      "maxLevel": 30,
+      "firstMp": 0,
+      "maxMp": 0,
+      "masterLevel": 10,
+      "books": {
+        "20": "殘暴炎魔",
+        "30": "闇黑龍王"
+      },
+      "description": "受到魔法攻擊時，回復扣掉 HP 的 40% 為 MP（原作：受到雷屬性傷害）"
     }
   ],
-  "version": "1.3.5",
+  "version": "1.4.0",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
@@ -66523,6 +69445,19 @@
           "town": "新加坡・駁船碼頭城"
         }
       ]
+    },
+    {
+      "id": "ereve",
+      "name": "耶雷弗",
+      "icon": "🕊️",
+      "districts": [
+        {
+          "id": "ereve",
+          "name": "耶雷弗",
+          "icon": "🕊️",
+          "town": "耶雷弗"
+        }
+      ]
     }
   ],
   "ships": [
@@ -66639,6 +69574,19 @@
       ],
       "icon": "✈️",
       "interval": null
+    },
+    {
+      "regions": [
+        "ereve",
+        "victoria"
+      ],
+      "name": "耶雷弗 ⇄ 魔法森林碼頭",
+      "price": 0,
+      "docks": [
+        "耶雷弗",
+        "維多利亞島・魔法森林碼頭"
+      ],
+      "icon": "🚢"
     }
   ],
   "featuredRoute": [
@@ -66827,6 +69775,90 @@
     "corsair": {
       "role": "神槍手四轉・火槍",
       "summary": "「海鷗特戰隊」6 隻 1200%（冷卻 5 秒）；「瞬‧迅雷」單體連射；「海盜船」加防禦還能用魚雷、加農炮。"
+    },
+    "noblesse": {
+      "role": "騎士團的初心者",
+      "summary": "皇家騎士團的起點，在耶雷弗出發。沒有技能、不給 SP；Lv.10 起可以轉聖魂劍士、烈焰巫師、破風使者、暗夜行者、閃雷悍將其中一個。"
+    },
+    "dawn_warrior_1": {
+      "role": "騎士團・近戰劍士",
+      "summary": "對應冒險家劍士（英雄）。用單手劍或雙手劍；「劍氣縱橫」一次打 6 隻，「靈魂」精靈跟著一起打。"
+    },
+    "dawn_warrior_2": {
+      "role": "聖魂劍士二轉・劍",
+      "summary": "「靈魂之刃」一次打 6 隻；「終極攻擊」打一隻 250%、打多隻每隻 150%。"
+    },
+    "dawn_warrior_3": {
+      "role": "聖魂劍士三轉・劍",
+      "summary": "「靈魂鬥氣」傷害最高 ×1.6；「進階靈魂」讓精靈改成機率追加一擊；「靈魂屬性」劍帶聖屬性。"
+    },
+    "dawn_warrior_4": {
+      "role": "聖魂劍士四轉・劍",
+      "summary": "「靈魂突刺」一次打 6 隻、每隻 2 下；「英勇狂斬」單體 3 下；「靈魂迴響」傷害再 +20%。"
+    },
+    "blaze_wizard_1": {
+      "role": "騎士團・火焰法師",
+      "summary": "對應冒險家火毒法師。所有攻擊都是火屬性；學會二轉「烈焰智慧」後，火焰會讓怪燃燒、每秒扣血（野王、突襲王也有效）。"
+    },
+    "blaze_wizard_2": {
+      "role": "烈焰巫師二轉・法杖",
+      "summary": "「烈焰智慧」開啟燃燒；「烈焰箭」貫穿 3 隻、「火柱」周圍 3 隻，打燃燒中的怪還會爆擊。"
+    },
+    "blaze_wizard_3": {
+      "role": "烈焰巫師三轉・法杖",
+      "summary": "「火焰吐息」一次打 6 隻；「火牢術屏障」施放後持續燒；「烈焰精通」燃燒更痛。"
+    },
+    "blaze_wizard_4": {
+      "role": "烈焰巫師四轉・法杖",
+      "summary": "「火風暴」一次打 6 隻、每隻 2 下；「火之書」自己與隊友最終傷害 +20%；「烈焰水靈」召喚獸。"
+    },
+    "wind_archer_1": {
+      "role": "騎士團・弓",
+      "summary": "對應冒險家弓箭手（箭神）。只能用弓（不能用弩）；「霸王箭」爆擊率最高 40%。"
+    },
+    "wind_archer_2": {
+      "role": "破風使者二轉・弓",
+      "summary": "「暴風射擊」一次打 3～6 隻；「終極攻擊」機率追加 250%。"
+    },
+    "wind_archer_3": {
+      "role": "破風使者三轉・弓",
+      "summary": "「箭雨」周圍 6 隻、「四連箭」單體 4 下；「阿爾法」開著才能用四轉的阿爾法技能。"
+    },
+    "wind_archer_4": {
+      "role": "破風使者四轉・弓",
+      "summary": "阿爾法開著時：「疾風光速神弩」一次打 6 隻 424%、「疾風掃射」單體 3 下各 323%。"
+    },
+    "night_walker_1": {
+      "role": "騎士團・拳套",
+      "summary": "對應冒險家盜賊（夜使者）。只能用拳套＋飛鏢；「雙飛斬」跟盜賊同一招，傷害照 LUK 算。"
+    },
+    "night_walker_2": {
+      "role": "暗夜行者二轉・拳套",
+      "summary": "「三飛閃」單體 3 鏢；「吸血」一次打 3～6 隻、每隻 4 下還能回血。"
+    },
+    "night_walker_3": {
+      "role": "暗夜行者三轉・拳套",
+      "summary": "「風魔手裏劍」穿透 6 隻、出手快；「四飛閃」單體 4 鏢；「暗影蝙蝠」用技能時機率一起攻擊。"
+    },
+    "night_walker_4": {
+      "role": "暗夜行者四轉・拳套",
+      "summary": "「五連投擲」單體 5 鏢；「毒炸彈」一次打 6 隻、劇毒對王也有效；「蝙蝠交流」蝙蝠更多更痛。"
+    },
+    "thunder_breaker_1": {
+      "role": "騎士團・指虎",
+      "summary": "對應冒險家海盜（拳霸）。只能用指虎（不能用火槍）；「衝擊拳」「旋風斬」跟海盜同一招。"
+    },
+    "thunder_breaker_2": {
+      "role": "閃雷悍將二轉・指虎",
+      "summary": "「雷鳴」讓指虎帶雷屬性、無視物防；「颶風飛擊」單體 2 下各 290%、「狂暴衝擊」一次打 3 隻。"
+    },
+    "thunder_breaker_3": {
+      "role": "閃雷悍將三轉・指虎",
+      "summary": "「閃光擊」開著時每次出手追加一次雷擊（打 2～3 隻）；「閃電重擊」單體 400%。"
+    },
+    "thunder_breaker_4": {
+      "role": "閃雷悍將四轉・指虎",
+      "summary": "「閃電疾拳」單體 6 下；「鯨噬」一次打 6 隻 745%；「進階閃電」讓閃光擊打更多隻、更痛。"
     }
   },
   "skillBooks": {
@@ -68202,6 +71234,473 @@
           "papulatus"
         ]
       },
+      "book_cygnus_knight_20": {
+        "name": "西格諾斯騎士",
+        "kind": "20",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail",
+          "krexel",
+          "arkarium"
+        ]
+      },
+      "book_dw_soul_echo_20": {
+        "name": "靈魂迴響",
+        "kind": "20",
+        "monsters": [
+          "mob_5922b7ec3f91",
+          "frontier_ancient"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_dw_soul_echo_30": {
+        "name": "靈魂迴響",
+        "kind": "30",
+        "monsters": [
+          "mob_f735482139bb",
+          "frontier_overseer"
+        ],
+        "bosses": [],
+        "raids": [
+          "papulatusHard",
+          "krexel",
+          "arkarium"
+        ]
+      },
+      "book_dw_guardian_armor_20": {
+        "name": "守護者之甲",
+        "kind": "20",
+        "monsters": [
+          "mob_f735482139bb"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_dw_guardian_armor_30": {
+        "name": "守護者之甲",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [
+          "manon",
+          "lilynouch"
+        ],
+        "raids": []
+      },
+      "book_dw_soul_driver_30": {
+        "name": "靈魂突刺",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail",
+          "epinea",
+          "arkarium"
+        ]
+      },
+      "book_dw_brave_slash_20": {
+        "name": "英勇狂斬",
+        "kind": "20",
+        "monsters": [
+          "mob_a212b205ae3e"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_dw_soul_sword_20": {
+        "name": "魂之劍",
+        "kind": "20",
+        "monsters": [
+          "mob_797f3138a8bd"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_dw_soul_sword_30": {
+        "name": "魂之劍",
+        "kind": "30",
+        "monsters": [
+          "mob_f735482139bb"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_bw_flame_truth_20": {
+        "name": "烈焰真理",
+        "kind": "20",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_bw_fire_walk_20": {
+        "name": "火步行",
+        "kind": "20",
+        "monsters": [
+          "mob_a212b205ae3e"
+        ],
+        "bosses": [
+          "manon"
+        ],
+        "raids": []
+      },
+      "book_bw_fire_walk_30": {
+        "name": "火步行",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [
+          "lyka"
+        ],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_bw_book_of_fire_20": {
+        "name": "火之書",
+        "kind": "20",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_bw_fire_storm_20": {
+        "name": "火風暴",
+        "kind": "20",
+        "monsters": [
+          "mob_dc927578ff6a"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_bw_fire_curtain_20": {
+        "name": "火幕",
+        "kind": "20",
+        "monsters": [
+          "mob_a212b205ae3e"
+        ],
+        "bosses": [
+          "manon"
+        ],
+        "raids": []
+      },
+      "book_bw_fire_curtain_30": {
+        "name": "火幕",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [
+          "lyka"
+        ],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_bw_ifrit_20": {
+        "name": "烈焰水靈",
+        "kind": "20",
+        "monsters": [
+          "mob_5b41c8b79229"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_bw_ifrit_30": {
+        "name": "烈焰水靈",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "papulatusHard"
+        ]
+      },
+      "book_wa_feather_20": {
+        "name": "身輕如羽",
+        "kind": "20",
+        "monsters": [
+          "mob_797f3138a8bd"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_wa_wind_prayer_20": {
+        "name": "風之祈禱",
+        "kind": "20",
+        "monsters": [
+          "mob_797f3138a8bd"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_wa_advanced_storm_30": {
+        "name": "進階暴風",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail",
+          "epinea",
+          "krexel",
+          "arkarium"
+        ]
+      },
+      "book_wa_gale_crossbow_20": {
+        "name": "疾風光速神弩",
+        "kind": "20",
+        "monsters": [
+          "mob_5922b7ec3f91",
+          "frontier_ancient"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_wa_gale_crossbow_30": {
+        "name": "疾風光速神弩",
+        "kind": "30",
+        "monsters": [
+          "frontier_overseer"
+        ],
+        "bosses": [],
+        "raids": [
+          "papulatusHard",
+          "papulatus",
+          "krexel",
+          "arkarium"
+        ]
+      },
+      "book_wa_gale_barrage_20": {
+        "name": "疾風掃射",
+        "kind": "20",
+        "monsters": [
+          "mob_5922b7ec3f91",
+          "frontier_ancient"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_wa_gale_barrage_30": {
+        "name": "疾風掃射",
+        "kind": "30",
+        "monsters": [
+          "frontier_overseer"
+        ],
+        "bosses": [],
+        "raids": [
+          "papulatusHard",
+          "papulatus",
+          "krexel",
+          "arkarium"
+        ]
+      },
+      "book_nw_throwing_expert_20": {
+        "name": "投擲專家",
+        "kind": "20",
+        "monsters": [
+          "mob_797f3138a8bd"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_nw_advanced_thunderbird_20": {
+        "name": "進階黑暗雷鳥",
+        "kind": "20",
+        "monsters": [
+          "mob_b54c692ec552"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_nw_advanced_thunderbird_30": {
+        "name": "進階黑暗雷鳥",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "papulatusHard"
+        ]
+      },
+      "book_nw_bat_affinity_20": {
+        "name": "蝙蝠交流",
+        "kind": "20",
+        "monsters": [
+          "mob_63d7d1008251",
+          "mob_37e0c5595a5e"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_nw_evasion_20": {
+        "name": "躲避",
+        "kind": "20",
+        "monsters": [
+          "mob_dc927578ff6a"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_nw_evasion_30": {
+        "name": "躲避",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [
+          "leviathan",
+          "dodo"
+        ],
+        "raids": []
+      },
+      "book_nw_poison_bomb_20": {
+        "name": "毒炸彈",
+        "kind": "20",
+        "monsters": [
+          "mob_b54c692ec552"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_nw_poison_bomb_30": {
+        "name": "毒炸彈",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "papulatusHard"
+        ]
+      },
+      "book_nw_quintuple_throw_30": {
+        "name": "五連投擲",
+        "kind": "30",
+        "monsters": [
+          "frontier_overseer"
+        ],
+        "bosses": [],
+        "raids": [
+          "horntail",
+          "krexel",
+          "arkarium"
+        ]
+      },
+      "book_tb_thunder_will_20": {
+        "name": "雷霆意志",
+        "kind": "20",
+        "monsters": [
+          "mob_a212b205ae3e",
+          "mob_c7113d8a857a"
+        ],
+        "bosses": [
+          "leviathan"
+        ],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_tb_thunder_will_30": {
+        "name": "雷霆意志",
+        "kind": "30",
+        "monsters": [
+          "mob_c7113d8a857a"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_tb_advanced_lightning_20": {
+        "name": "進階閃電",
+        "kind": "20",
+        "monsters": [
+          "mob_b54c692ec552"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_tb_lightning_fist_20": {
+        "name": "閃電疾拳",
+        "kind": "20",
+        "monsters": [
+          "mob_1dc5170a2c6a",
+          "frontier_ancient"
+        ],
+        "bosses": [
+          "dodo"
+        ],
+        "raids": []
+      },
+      "book_tb_lightning_fist_30": {
+        "name": "閃電疾拳",
+        "kind": "30",
+        "monsters": [
+          "frontier_overseer"
+        ],
+        "bosses": [],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_tb_whale_20": {
+        "name": "鯨噬",
+        "kind": "20",
+        "monsters": [
+          "mob_63d7d1008251"
+        ],
+        "bosses": [],
+        "raids": []
+      },
+      "book_tb_whale_30": {
+        "name": "鯨噬",
+        "kind": "30",
+        "monsters": [
+          "mob_44eb68d7f8fb"
+        ],
+        "bosses": [
+          "manon"
+        ],
+        "raids": []
+      },
+      "book_tb_flash_20": {
+        "name": "閃光",
+        "kind": "20",
+        "monsters": [
+          "mob_1dc5170a2c6a",
+          "frontier_ancient"
+        ],
+        "bosses": [
+          "dodo"
+        ],
+        "raids": []
+      },
+      "book_tb_flash_30": {
+        "name": "閃光",
+        "kind": "30",
+        "monsters": [
+          "frontier_overseer"
+        ],
+        "bosses": [],
+        "raids": [
+          "papulatus"
+        ]
+      },
+      "book_tb_lightning_body_30": {
+        "name": "閃電之軀",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail",
+          "krexel",
+          "arkarium"
+        ]
+      },
       "book_monster_magnet_30": {
         "name": "絕對引力",
         "kind": "30",
@@ -68248,6 +71747,81 @@
         ],
         "standIn": [
           "海怒斯"
+        ]
+      },
+      "book_dw_brave_slash_30": {
+        "name": "英勇狂斬",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail"
+        ],
+        "standIn": [
+          "海怒斯"
+        ]
+      },
+      "book_bw_book_of_fire_30": {
+        "name": "火之書",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail",
+          "zakum"
+        ],
+        "standIn": [
+          "海怒斯"
+        ]
+      },
+      "book_bw_fire_storm_30": {
+        "name": "火風暴",
+        "kind": "30",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "horntail"
+        ],
+        "standIn": [
+          "海怒斯"
+        ]
+      },
+      "book_dw_soul_driver_20": {
+        "name": "靈魂突刺",
+        "kind": "20",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_wa_advanced_storm_20": {
+        "name": "進階暴風",
+        "kind": "20",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_nw_quintuple_throw_20": {
+        "name": "五連投擲",
+        "kind": "20",
+        "monsters": [
+          "frontier_ancient"
+        ],
+        "bosses": [],
+        "raids": [
+          "zakum"
+        ]
+      },
+      "book_tb_lightning_body_20": {
+        "name": "閃電之軀",
+        "kind": "20",
+        "monsters": [],
+        "bosses": [],
+        "raids": [
+          "zakum"
         ]
       }
     },
