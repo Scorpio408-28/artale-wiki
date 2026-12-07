@@ -63547,8 +63547,8 @@
       ],
       "maxLevel": 30,
       "hits": 1,
-      "firstPercent": 73,
-      "maxPercent": 160,
+      "firstPercent": 110,
+      "maxPercent": 240,
       "targets": 6,
       "firstMp": 25,
       "maxMp": 35,
@@ -63567,8 +63567,8 @@
       ],
       "maxLevel": 30,
       "hits": 1,
-      "firstPercent": 72,
-      "maxPercent": 130,
+      "firstPercent": 108,
+      "maxPercent": 195,
       "targets": 6,
       "firstMp": 25,
       "maxMp": 35,
@@ -65331,7 +65331,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
-      "description": "一次打 6 隻，冷卻 5 秒"
+      "description": "一次打 6 隻，冷卻 5 秒；出手和一般招一樣快（文字版加強）"
     },
     {
       "id": "rapid_fire",
@@ -65420,7 +65420,7 @@
       ],
       "maxLevel": 30,
       "hits": 1,
-      "firstPercent": 390,
+      "firstPercent": 520,
       "maxPercent": 780,
       "targets": 6,
       "firstMp": 22,
@@ -65433,7 +65433,7 @@
         "20": "拉圖斯、化石龍長老",
         "30": "萊伊卡、赤翼龍"
       },
-      "description": "貫穿 6 隻；要學會海盜船"
+      "description": "貫穿 6 隻；要學會海盜船（文字版加強：一律 6 隻）"
     },
     {
       "id": "hypnotize",
@@ -67365,7 +67365,7 @@
       "description": "受到魔法攻擊時，回復扣掉 HP 的 40% 為 MP（原作：受到雷屬性傷害）"
     }
   ],
-  "version": "1.5.0",
+  "version": "1.5.1",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
