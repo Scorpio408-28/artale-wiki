@@ -23470,6 +23470,105 @@
       "levelRequired": 170,
       "raid": true,
       "fieldBoss": "arkarium"
+    },
+    "ra_pierre_normal": {
+      "name": "露塔必思・比艾樂的庭院",
+      "sourceName": "Root Abyss (Pierre)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 180,
+      "monsters": [],
+      "levelRequired": 180,
+      "raid": true,
+      "fieldBoss": "pierre"
+    },
+    "ra_vonbon_normal": {
+      "name": "露塔必思・斑斑的時空",
+      "sourceName": "Root Abyss (Von Bon)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 180,
+      "monsters": [],
+      "levelRequired": 180,
+      "raid": true,
+      "fieldBoss": "vonbon"
+    },
+    "ra_queen_normal": {
+      "name": "露塔必思・血腥皇后的城堡",
+      "sourceName": "Root Abyss (Crimson Queen)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 180,
+      "monsters": [],
+      "levelRequired": 180,
+      "raid": true,
+      "fieldBoss": "crimsonQueen"
+    },
+    "ra_vellum_normal": {
+      "name": "露塔必思・貝倫的祭壇",
+      "sourceName": "Root Abyss (Vellum)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 180,
+      "monsters": [],
+      "levelRequired": 180,
+      "raid": true,
+      "fieldBoss": "vellum"
+    },
+    "ra_pierre_chaos": {
+      "name": "露塔必思・混沌比艾樂的庭院",
+      "sourceName": "Root Abyss (Chaos Pierre)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 200,
+      "monsters": [],
+      "levelRequired": 200,
+      "raid": true,
+      "fieldBoss": "pierreChaos"
+    },
+    "ra_vonbon_chaos": {
+      "name": "露塔必思・混沌斑斑的時空",
+      "sourceName": "Root Abyss (Chaos Von Bon)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 200,
+      "monsters": [],
+      "levelRequired": 200,
+      "raid": true,
+      "fieldBoss": "vonbonChaos"
+    },
+    "ra_queen_chaos": {
+      "name": "露塔必思・混沌血腥皇后的城堡",
+      "sourceName": "Root Abyss (Chaos Crimson Queen)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 200,
+      "monsters": [],
+      "levelRequired": 200,
+      "raid": true,
+      "fieldBoss": "crimsonQueenChaos"
+    },
+    "ra_vellum_chaos": {
+      "name": "露塔必思・混沌貝倫的祭壇",
+      "sourceName": "Root Abyss (Chaos Vellum)",
+      "region": "temple",
+      "district": "temple",
+      "minLevel": 200,
+      "monsters": [],
+      "levelRequired": 200,
+      "raid": true,
+      "fieldBoss": "vellumChaos"
+    },
+    "ereve_cygnus_garden": {
+      "name": "耶雷弗・西格諾斯的庭院",
+      "sourceName": "Cygnus's Garden",
+      "region": "ereve",
+      "district": "ereve",
+      "minLevel": 200,
+      "monsters": [],
+      "levelRequired": 200,
+      "raid": true,
+      "fieldBoss": "cygnus"
     }
   },
   "monsters": {
@@ -62288,6 +62387,1113 @@
       ],
       "attackTypeSource": "阿泰爾招式有物理與魔法（玩家攻略）；文字版暫定物理／魔法交替，威力沿用attack",
       "boss": true
+    },
+    "pierre": {
+      "name": "比艾樂",
+      "englishName": "Pierre",
+      "level": 180,
+      "def": 3500,
+      "mdef": 3500,
+      "avoid": 25,
+      "accuracy": 1500,
+      "attack": 1000,
+      "smash": {
+        "damage": 6500,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "normal",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 900000,
+      "map": "ra_pierre_normal",
+      "mesoBag": [
+        2000000,
+        3000000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 10,
+          "max": 20
+        },
+        {
+          "id": "elixir",
+          "min": 20,
+          "max": 40
+        }
+      ],
+      "parts": [
+        {
+          "key": "p1",
+          "name": "比艾樂",
+          "stage": 1,
+          "hp": 214600000,
+          "attack": 1000,
+          "def": 3500,
+          "mdef": 3500,
+          "level": 180,
+          "avoid": 25
+        },
+        {
+          "key": "p2",
+          "name": "比艾樂（變色）",
+          "stage": 2,
+          "effect": {
+            "colorHat": 0.2
+          },
+          "effectText": "變色：王和你的帽子同色時傷害變成幫王補血、不同色傷害加倍",
+          "hp": 525400000,
+          "attack": 1000,
+          "def": 3500,
+          "mdef": 3500,
+          "level": 180,
+          "avoid": 25
+        }
+      ],
+      "stages": {
+        "1": "第 1 階段",
+        "2": "第 2 階段（變色）"
+      },
+      "partWord": "型態",
+      "smashName": "帽子重擊",
+      "lootHint": "露塔必思褲子碎片",
+      "fragments": [
+        "ra_frag_normal_bottom"
+      ],
+      "partOrder": [
+        "p1",
+        "p2"
+      ],
+      "exp": 37000000,
+      "boss": true
+    },
+    "vonbon": {
+      "name": "斑斑",
+      "englishName": "Von Bon",
+      "level": 180,
+      "def": 3500,
+      "mdef": 3500,
+      "avoid": 25,
+      "accuracy": 1500,
+      "attack": 1000,
+      "smash": {
+        "damage": 6500,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "normal",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 480000,
+      "map": "ra_vonbon_normal",
+      "mesoBag": [
+        2000000,
+        3000000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 10,
+          "max": 20
+        },
+        {
+          "id": "elixir",
+          "min": 20,
+          "max": 40
+        }
+      ],
+      "parts": [
+        {
+          "key": "v1",
+          "name": "斑斑",
+          "stage": 1,
+          "effect": {
+            "clock": 30000
+          },
+          "effectText": "時鐘：每場可能時限 -30 秒（白鐘）或 +30 秒（黑鐘）",
+          "hp": 450000000,
+          "attack": 1000,
+          "def": 3500,
+          "mdef": 3500,
+          "level": 180,
+          "avoid": 25
+        }
+      ],
+      "stages": {
+        "1": "本體"
+      },
+      "partWord": "型態",
+      "smashName": "時間之錘",
+      "lootHint": "露塔必思上衣碎片",
+      "fragments": [
+        "ra_frag_normal_top"
+      ],
+      "partOrder": [
+        "v1"
+      ],
+      "exp": 22500000,
+      "boss": true
+    },
+    "crimsonQueen": {
+      "name": "血腥皇后",
+      "englishName": "Crimson Queen",
+      "level": 180,
+      "def": 3500,
+      "mdef": 3500,
+      "avoid": 25,
+      "accuracy": 1500,
+      "attack": 1000,
+      "smash": {
+        "damage": 6500,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "normal",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 900000,
+      "map": "ra_queen_normal",
+      "mesoBag": [
+        2000000,
+        3000000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 10,
+          "max": 20
+        },
+        {
+          "id": "elixir",
+          "min": 20,
+          "max": 40
+        }
+      ],
+      "parts": [
+        {
+          "key": "q1",
+          "name": "血腥皇后",
+          "stage": 1,
+          "effect": {
+            "faces": {
+              "heat": 0.3,
+              "corrode": 0.3,
+              "heal": 0.01
+            }
+          },
+          "effectText": "換臉：憤怒（受到傷害 +30%）、微笑（魅惑一個隊員直接陣亡，皇后回血 1%）、喜悅（黑洞，傷害 -30%）",
+          "hp": 560000000,
+          "attack": 1000,
+          "def": 3500,
+          "mdef": 3500,
+          "level": 180,
+          "avoid": 25
+        }
+      ],
+      "stages": {
+        "1": "本體"
+      },
+      "partWord": "型態",
+      "smashName": "血之刃",
+      "lootHint": "露塔必思帽子碎片",
+      "fragments": [
+        "ra_frag_normal_hat"
+      ],
+      "partOrder": [
+        "q1"
+      ],
+      "exp": 28000000,
+      "boss": true
+    },
+    "vellum": {
+      "name": "貝倫",
+      "englishName": "Vellum",
+      "level": 185,
+      "def": 3500,
+      "mdef": 3500,
+      "avoid": 25,
+      "accuracy": 1500,
+      "attack": 1250,
+      "smash": {
+        "damage": 7800,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "normal",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 900000,
+      "map": "ra_vellum_normal",
+      "mesoBag": [
+        2000000,
+        3000000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 10,
+          "max": 20
+        },
+        {
+          "id": "elixir",
+          "min": 20,
+          "max": 40
+        }
+      ],
+      "parts": [
+        {
+          "key": "b1",
+          "name": "貝倫",
+          "stage": 1,
+          "effect": {
+            "rock": 0.1,
+            "strike": "毒液"
+          },
+          "effectText": "毒液（每場必中，最大 HP 10%）",
+          "hp": 680000000,
+          "attack": 1250,
+          "def": 3500,
+          "mdef": 3500,
+          "level": 185,
+          "avoid": 25
+        }
+      ],
+      "stages": {
+        "1": "本體"
+      },
+      "partWord": "型態",
+      "smashName": "尾巴橫掃",
+      "lootHint": "露塔必思武器碎片",
+      "fragments": [
+        "ra_frag_normal_weapon"
+      ],
+      "partOrder": [
+        "b1"
+      ],
+      "exp": 34000000,
+      "boss": true
+    },
+    "pierreChaos": {
+      "name": "混沌比艾樂",
+      "englishName": "Chaos Pierre",
+      "level": 190,
+      "def": 5000,
+      "mdef": 5000,
+      "avoid": 30,
+      "accuracy": 1800,
+      "attack": 1800,
+      "smash": {
+        "damage": 7500,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "chaos",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1200000,
+      "map": "ra_pierre_chaos",
+      "mesoBag": [
+        5000000,
+        7500000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 20,
+          "max": 40
+        },
+        {
+          "id": "elixir",
+          "min": 40,
+          "max": 80
+        }
+      ],
+      "parts": [
+        {
+          "key": "p1",
+          "name": "比艾樂",
+          "stage": 1,
+          "hp": 623500000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        },
+        {
+          "key": "p2",
+          "name": "比艾樂（變色）",
+          "stage": 2,
+          "effect": {
+            "colorHat": 0.2
+          },
+          "effectText": "變色：王和你的帽子同色時傷害變成幫王補血、不同色傷害加倍",
+          "hp": 860000000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        },
+        {
+          "key": "red",
+          "name": "紅比艾樂",
+          "stage": 3,
+          "effect": {
+            "twin": 0.1
+          },
+          "effectText": "分裂：紅藍兩隻要在同一場都打倒，只倒一隻的話下一場會帶 10% HP 復活",
+          "hp": 333250000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        },
+        {
+          "key": "blue",
+          "name": "藍比艾樂",
+          "stage": 3,
+          "effect": {
+            "twin": 0.1
+          },
+          "effectText": "分裂：紅藍兩隻要在同一場都打倒，只倒一隻的話下一場會帶 10% HP 復活",
+          "hp": 333250000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        }
+      ],
+      "stages": {
+        "1": "第 1 階段",
+        "2": "第 2 階段（變色）",
+        "3": "第 3 階段（分裂）"
+      },
+      "partWord": "型態",
+      "smashName": "帽子重擊",
+      "lootHint": "混沌露塔必思褲子碎片",
+      "fragments": [
+        "ra_frag_chaos_bottom"
+      ],
+      "partOrder": [
+        "p1",
+        "p2",
+        "red",
+        "blue"
+      ],
+      "exp": 107500000,
+      "boss": true
+    },
+    "vonbonChaos": {
+      "name": "混沌斑斑",
+      "englishName": "Chaos Von Bon",
+      "level": 190,
+      "def": 5000,
+      "mdef": 5000,
+      "avoid": 30,
+      "accuracy": 1800,
+      "attack": 1800,
+      "smash": {
+        "damage": 7500,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "chaos",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 600000,
+      "map": "ra_vonbon_chaos",
+      "mesoBag": [
+        5000000,
+        7500000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 20,
+          "max": 40
+        },
+        {
+          "id": "elixir",
+          "min": 40,
+          "max": 80
+        }
+      ],
+      "parts": [
+        {
+          "key": "v1",
+          "name": "斑斑",
+          "stage": 1,
+          "effect": {
+            "clock": 30000
+          },
+          "effectText": "時鐘：每場可能時限 -30 秒（白鐘）或 +30 秒（黑鐘）",
+          "hp": 515000000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        },
+        {
+          "key": "v2",
+          "name": "斑斑（時空崩壞）",
+          "stage": 2,
+          "effect": {
+            "clock": 30000,
+            "collapse": {
+              "every": 3,
+              "need": 0.006,
+              "hit": 0.6
+            }
+          },
+          "effectText": "時鐘；時空崩壞：每 3 場一次，那場你自己的傷害要到全場血量 0.6%（打倒分身），沒達到扣最大 HP 60%",
+          "hp": 515000000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        }
+      ],
+      "stages": {
+        "1": "第 1 階段",
+        "2": "第 2 階段（時空崩壞）"
+      },
+      "partWord": "型態",
+      "smashName": "時間之錘",
+      "lootHint": "混沌露塔必思上衣碎片",
+      "fragments": [
+        "ra_frag_chaos_top"
+      ],
+      "partOrder": [
+        "v1",
+        "v2"
+      ],
+      "exp": 51500000,
+      "boss": true
+    },
+    "crimsonQueenChaos": {
+      "name": "混沌血腥皇后",
+      "englishName": "Chaos Crimson Queen",
+      "level": 190,
+      "def": 5000,
+      "mdef": 5000,
+      "avoid": 30,
+      "accuracy": 1800,
+      "attack": 1800,
+      "smash": {
+        "damage": 7500,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "chaos",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1200000,
+      "map": "ra_queen_chaos",
+      "mesoBag": [
+        5000000,
+        7500000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 20,
+          "max": 40
+        },
+        {
+          "id": "elixir",
+          "min": 40,
+          "max": 80
+        }
+      ],
+      "parts": [
+        {
+          "key": "q1",
+          "name": "血腥皇后",
+          "stage": 1,
+          "effect": {
+            "faces": {
+              "heat": 0.4,
+              "corrode": 0.4,
+              "heal": 0.02
+            }
+          },
+          "effectText": "換臉：憤怒（受到傷害 +40%）、微笑（魅惑一個隊員直接陣亡，皇后回血 2%）、喜悅（黑洞，傷害 -40%）",
+          "hp": 1500000000,
+          "attack": 1800,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 190,
+          "avoid": 30
+        }
+      ],
+      "stages": {
+        "1": "本體"
+      },
+      "partWord": "型態",
+      "smashName": "血之刃",
+      "lootHint": "混沌露塔必思帽子碎片",
+      "fragments": [
+        "ra_frag_chaos_hat"
+      ],
+      "partOrder": [
+        "q1"
+      ],
+      "exp": 75000000,
+      "boss": true
+    },
+    "vellumChaos": {
+      "name": "混沌貝倫",
+      "englishName": "Chaos Vellum",
+      "level": 195,
+      "def": 5000,
+      "mdef": 5000,
+      "avoid": 30,
+      "accuracy": 1800,
+      "attack": 2250,
+      "smash": {
+        "damage": 9000,
+        "every": 4
+      },
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "chaos",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1200000,
+      "map": "ra_vellum_chaos",
+      "mesoBag": [
+        5000000,
+        7500000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 20,
+          "max": 40
+        },
+        {
+          "id": "elixir",
+          "min": 40,
+          "max": 80
+        }
+      ],
+      "parts": [
+        {
+          "key": "b1",
+          "name": "貝倫",
+          "stage": 1,
+          "effect": {
+            "rock": 0.1,
+            "strike": "毒液"
+          },
+          "effectText": "毒液（每場必中，最大 HP 10%）",
+          "hp": 1150500000,
+          "attack": 2250,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 195,
+          "avoid": 30
+        },
+        {
+          "key": "b2",
+          "name": "貝倫（深呼吸）",
+          "stage": 2,
+          "effect": {
+            "rock": 0.15,
+            "strike": "毒液",
+            "deepBreath": 3
+          },
+          "effectText": "毒液（每場必中，最大 HP 15%）；深呼吸：每 3 場一次，沒躲過直接陣亡（迴避越高越容易躲）",
+          "hp": 799500000,
+          "attack": 2250,
+          "def": 5000,
+          "mdef": 5000,
+          "level": 195,
+          "avoid": 30
+        }
+      ],
+      "stages": {
+        "1": "第 1 階段",
+        "2": "第 2 階段（深呼吸）"
+      },
+      "partWord": "型態",
+      "smashName": "尾巴橫掃",
+      "lootHint": "混沌露塔必思武器碎片",
+      "fragments": [
+        "ra_frag_chaos_weapon"
+      ],
+      "partOrder": [
+        "b1",
+        "b2"
+      ],
+      "exp": 97500000,
+      "boss": true
+    },
+    "cygnus": {
+      "name": "西格諾斯",
+      "englishName": "Cygnus",
+      "level": 200,
+      "def": 6000,
+      "mdef": 6000,
+      "avoid": 35,
+      "accuracy": 2000,
+      "attack": 2400,
+      "smash": {
+        "damage": 8500,
+        "every": 4
+      },
+      "smashName": "光之審判",
+      "hp": 0,
+      "raid": true,
+      "lootShare": 0,
+      "newBoss": true,
+      "tier": "cygnus",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
+      "map": "ereve_cygnus_garden",
+      "mesoBag": [
+        8000000,
+        12000000
+      ],
+      "drops": [],
+      "attackTypes": [
+        "physical",
+        "magic"
+      ],
+      "attackTypeSource": "原作有物理與魔法招式；文字版暫定物理／魔法交替",
+      "supplies": [
+        {
+          "id": "power_elixir",
+          "min": 30,
+          "max": 60
+        },
+        {
+          "id": "elixir",
+          "min": 60,
+          "max": 120
+        }
+      ],
+      "parts": [
+        {
+          "key": "c1",
+          "name": "西格諾斯",
+          "stage": 1,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢"
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）",
+          "hp": 936000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "beast",
+          "name": "神獸",
+          "stage": 2,
+          "hp": 312000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c2",
+          "name": "西格諾斯",
+          "stage": 3,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢"
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）",
+          "hp": 416000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "k_mihile",
+          "name": "騎士團長米哈逸",
+          "stage": 4,
+          "effect": {
+            "nuke": 0.9
+          },
+          "effectText": "打倒時西格諾斯放暗黑創世（全隊扣最大 HP 90%）",
+          "hp": 156000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c4",
+          "name": "西格諾斯",
+          "stage": 4,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢"
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）",
+          "hp": 364000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "k_oz",
+          "name": "騎士團長奧茲",
+          "stage": 5,
+          "effect": {
+            "nuke": 0.9
+          },
+          "effectText": "打倒時西格諾斯放暗黑創世（全隊扣最大 HP 90%）",
+          "hp": 156000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c5",
+          "name": "西格諾斯",
+          "stage": 5,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢"
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）",
+          "hp": 364000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "k_irena",
+          "name": "騎士團長伊麗娜",
+          "stage": 6,
+          "effect": {
+            "nuke": 0.9
+          },
+          "effectText": "打倒時西格諾斯放暗黑創世（全隊扣最大 HP 90%）",
+          "hp": 156000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c6",
+          "name": "西格諾斯",
+          "stage": 6,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢",
+            "potionCut": 0.5
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）；殭屍化（藥水回復量減半）",
+          "hp": 364000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "k_eckhart",
+          "name": "騎士團長伊卡勒特",
+          "stage": 7,
+          "effect": {
+            "nuke": 0.9
+          },
+          "effectText": "打倒時西格諾斯放暗黑創世（全隊扣最大 HP 90%）",
+          "hp": 156000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c7",
+          "name": "西格諾斯",
+          "stage": 7,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢",
+            "potionCut": 0.5
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）；殭屍化（藥水回復量減半）",
+          "hp": 364000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "k_hawkeye",
+          "name": "騎士團長鷹眼",
+          "stage": 8,
+          "effect": {
+            "nuke": 0.9
+          },
+          "effectText": "打倒時西格諾斯放暗黑創世（全隊扣最大 HP 90%）",
+          "hp": 156000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c8",
+          "name": "西格諾斯",
+          "stage": 8,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢",
+            "potionCut": 0.5
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）；殭屍化（藥水回復量減半）",
+          "hp": 364000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "c9",
+          "name": "西格諾斯",
+          "stage": 9,
+          "effect": {
+            "rock": 0.05,
+            "strike": "光之矢",
+            "potionCut": 0.5
+          },
+          "effectText": "光之矢（每場必中，最大 HP 5%）；殭屍化（藥水回復量減半）",
+          "hp": 676000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "f_mihile",
+          "name": "騎士團長米哈逸",
+          "stage": 9,
+          "effect": {
+            "seal": 0.1
+          },
+          "effectText": "封印（10% 機率這場只能普通攻擊）",
+          "hp": 52000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "f_oz",
+          "name": "騎士團長奧茲",
+          "stage": 9,
+          "effect": {
+            "rock": 0.05,
+            "strike": "火焰"
+          },
+          "effectText": "火焰（每場必中，最大 HP 5%）",
+          "hp": 52000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "f_irena",
+          "name": "騎士團長伊麗娜",
+          "stage": 9,
+          "effect": {
+            "heat": 0.1
+          },
+          "effectText": "風暴（受到傷害 +10%）",
+          "hp": 52000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "f_eckhart",
+          "name": "騎士團長伊卡勒特",
+          "stage": 9,
+          "effect": {
+            "corrode": 0.1
+          },
+          "effectText": "暗影（傷害 -10%）",
+          "hp": 52000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        },
+        {
+          "key": "f_hawkeye",
+          "name": "騎士團長鷹眼",
+          "stage": 9,
+          "effect": {
+            "rock": 0.05,
+            "strike": "雷擊"
+          },
+          "effectText": "雷擊（每場必中，最大 HP 5%）",
+          "hp": 52000000,
+          "attack": 2400,
+          "def": 6000,
+          "mdef": 6000,
+          "level": 200,
+          "avoid": 35
+        }
+      ],
+      "stages": {
+        "1": "第 1 階段",
+        "2": "神獸",
+        "3": "第 2 階段",
+        "4": "騎士團長（1）",
+        "5": "騎士團長（2）",
+        "6": "騎士團長（3，殭屍化）",
+        "7": "騎士團長（4）",
+        "8": "騎士團長（5）",
+        "9": "最終階段（團長全出）"
+      },
+      "partWord": "目標",
+      "lootHint": "女皇防具碎片、女皇武器碎片、女皇的肩膀",
+      "fragments": [
+        "empress_frag_armor",
+        "empress_frag_weapon"
+      ],
+      "classDrops": [
+        {
+          "base": "empress_shoulder",
+          "chance": 0.1
+        }
+      ],
+      "partOrder": [
+        "c1",
+        "beast",
+        "c2",
+        "k_mihile",
+        "c4",
+        "k_oz",
+        "c5",
+        "k_irena",
+        "c6",
+        "k_eckhart",
+        "c7",
+        "k_hawkeye",
+        "c8",
+        "c9",
+        "f_mihile",
+        "f_oz",
+        "f_irena",
+        "f_eckhart",
+        "f_hawkeye"
+      ],
+      "exp": 260000000,
+      "boss": true
     }
   },
   "skills": [
@@ -69579,7 +70785,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%（原作假人換算，暫定）"
     }
   ],
-  "version": "1.7.0",
+  "version": "1.8.0",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
@@ -76383,6 +77589,3552 @@
         "hp": 300,
         "mp": 300,
         "upgradeSlots": 0
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_hat_warrior",
+      "kind": "equipment",
+      "name": "混沌・高貴的帽子（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "hp": 360,
+        "mp": 360,
+        "atk": 2,
+        "def": 390,
+        "mdef": 390,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_top_warrior",
+      "kind": "equipment",
+      "name": "混沌・鷹眼上衣（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 210,
+        "mdef": 210,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_bottom_warrior",
+      "kind": "equipment",
+      "name": "混沌・黃蜘蛛褲子（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 210,
+        "mdef": 210,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_one_handed_sword",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾單手劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED SWORD",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 164,
+        "attackSpeed": 5,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_one_handed_axe",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾單手斧",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED AXE",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 164,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_one_handed_blunt_weapon",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾單手棍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED BLUNT WEAPON",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 164,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_two_handed_sword",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾雙手劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED SWORD",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 171,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_two_handed_axe",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾雙手斧",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED AXE",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 171,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_two_handed_blunt_weapon",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾雙手棍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED BLUNT WEAPON",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 171,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_spear",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾槍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SPEAR",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 171,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_polearm",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾矛",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "POLEARM",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 153,
+        "attackSpeed": 8,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_hat_warrior",
+      "kind": "equipment",
+      "name": "普通・高貴的帽子（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "hp": 180,
+        "mp": 180,
+        "atk": 1,
+        "def": 195,
+        "mdef": 195,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_top_warrior",
+      "kind": "equipment",
+      "name": "普通・鷹眼上衣（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 15,
+        "dex": 15,
+        "atk": 1,
+        "def": 105,
+        "mdef": 105,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_bottom_warrior",
+      "kind": "equipment",
+      "name": "普通・黃蜘蛛褲子（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 15,
+        "dex": 15,
+        "atk": 1,
+        "def": 105,
+        "mdef": 105,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_one_handed_sword",
+      "kind": "equipment",
+      "name": "普通・夫尼爾單手劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED SWORD",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 123,
+        "attackSpeed": 5,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_one_handed_axe",
+      "kind": "equipment",
+      "name": "普通・夫尼爾單手斧",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED AXE",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 123,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_one_handed_blunt_weapon",
+      "kind": "equipment",
+      "name": "普通・夫尼爾單手棍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED BLUNT WEAPON",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 123,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_two_handed_sword",
+      "kind": "equipment",
+      "name": "普通・夫尼爾雙手劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED SWORD",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 128,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_two_handed_axe",
+      "kind": "equipment",
+      "name": "普通・夫尼爾雙手斧",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED AXE",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 128,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_two_handed_blunt_weapon",
+      "kind": "equipment",
+      "name": "普通・夫尼爾雙手棍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED BLUNT WEAPON",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 128,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_spear",
+      "kind": "equipment",
+      "name": "普通・夫尼爾槍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SPEAR",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 128,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_polearm",
+      "kind": "equipment",
+      "name": "普通・夫尼爾矛",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "POLEARM",
+      "level": 150,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 115,
+        "attackSpeed": 8,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "empress_hat_warrior",
+      "kind": "equipment",
+      "name": "女皇的帽子（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 25,
+        "dex": 25,
+        "hp": 300,
+        "mp": 300,
+        "atk": 1,
+        "def": 325,
+        "mdef": 325,
+        "upgradeSlots": 11
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_overall_warrior",
+      "kind": "equipment",
+      "name": "女皇的套服（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "OVERALL",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 350,
+        "mdef": 350,
+        "upgradeSlots": 13
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoes_warrior",
+      "kind": "equipment",
+      "name": "女皇的鞋子（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOES",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 15,
+        "dex": 15,
+        "atk": 1,
+        "speed": 10,
+        "jump": 5,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_gloves_warrior",
+      "kind": "equipment",
+      "name": "女皇的手套（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GLOVES",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 16,
+        "dex": 16,
+        "hp": 350,
+        "atk": 5,
+        "def": 80,
+        "mdef": 80,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_cape_warrior",
+      "kind": "equipment",
+      "name": "女皇的披風（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CAPE",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 7,
+        "dex": 7,
+        "atk": 1,
+        "speed": 10,
+        "jump": 5,
+        "def": 200,
+        "mdef": 200,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoulder_warrior",
+      "kind": "equipment",
+      "name": "女皇的肩膀（劍士）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOULDERPAD",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 11,
+        "dex": 11,
+        "int": 11,
+        "luk": 11,
+        "atk": 7,
+        "matk": 7,
+        "def": 100,
+        "mdef": 100,
+        "upgradeSlots": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_one_handed_sword",
+      "kind": "equipment",
+      "name": "女皇的單手劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED SWORD",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 131,
+        "attackSpeed": 5,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_one_handed_axe",
+      "kind": "equipment",
+      "name": "女皇的單手斧",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED AXE",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 131,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_one_handed_blunt_weapon",
+      "kind": "equipment",
+      "name": "女皇的單手棍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "ONE-HANDED BLUNT WEAPON",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 131,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_two_handed_sword",
+      "kind": "equipment",
+      "name": "女皇的雙手劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED SWORD",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 137,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_two_handed_axe",
+      "kind": "equipment",
+      "name": "女皇的雙手斧",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED AXE",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 137,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_two_handed_blunt_weapon",
+      "kind": "equipment",
+      "name": "女皇的雙手棍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TWO-HANDED BLUNT WEAPON",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 137,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_spear",
+      "kind": "equipment",
+      "name": "女皇的槍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SPEAR",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 137,
+        "attackSpeed": 7,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_polearm",
+      "kind": "equipment",
+      "name": "女皇的矛",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "POLEARM",
+      "level": 140,
+      "jobs": [
+        "WARRIOR"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 122,
+        "attackSpeed": 8,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_hat_magician",
+      "kind": "equipment",
+      "name": "混沌・高貴的帽子（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 40,
+        "luk": 40,
+        "hp": 360,
+        "mp": 360,
+        "matk": 2,
+        "def": 180,
+        "mdef": 180,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_top_magician",
+      "kind": "equipment",
+      "name": "混沌・鷹眼上衣（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 30,
+        "luk": 30,
+        "matk": 2,
+        "def": 120,
+        "mdef": 120,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_bottom_magician",
+      "kind": "equipment",
+      "name": "混沌・黃蜘蛛褲子（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 30,
+        "luk": 30,
+        "matk": 2,
+        "def": 120,
+        "mdef": 120,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_wand",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾短杖",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "WAND",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 40,
+        "luk": 40,
+        "atk": 119,
+        "matk": 201,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_staff",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾長杖",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "STAFF",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 40,
+        "luk": 40,
+        "atk": 126,
+        "matk": 204,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_hat_magician",
+      "kind": "equipment",
+      "name": "普通・高貴的帽子（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 20,
+        "luk": 20,
+        "hp": 180,
+        "mp": 180,
+        "matk": 1,
+        "def": 90,
+        "mdef": 90,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_top_magician",
+      "kind": "equipment",
+      "name": "普通・鷹眼上衣（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 15,
+        "luk": 15,
+        "matk": 1,
+        "def": 60,
+        "mdef": 60,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_bottom_magician",
+      "kind": "equipment",
+      "name": "普通・黃蜘蛛褲子（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 15,
+        "luk": 15,
+        "matk": 1,
+        "def": 60,
+        "mdef": 60,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_wand",
+      "kind": "equipment",
+      "name": "普通・夫尼爾短杖",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "WAND",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 20,
+        "luk": 20,
+        "atk": 89,
+        "matk": 151,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_staff",
+      "kind": "equipment",
+      "name": "普通・夫尼爾長杖",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "STAFF",
+      "level": 150,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 20,
+        "luk": 20,
+        "atk": 95,
+        "matk": 153,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "empress_hat_magician",
+      "kind": "equipment",
+      "name": "女皇的帽子（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 25,
+        "luk": 25,
+        "hp": 300,
+        "mp": 300,
+        "matk": 1,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 11
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_overall_magician",
+      "kind": "equipment",
+      "name": "女皇的套服（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "OVERALL",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 30,
+        "luk": 30,
+        "matk": 2,
+        "def": 200,
+        "mdef": 200,
+        "upgradeSlots": 13
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoes_magician",
+      "kind": "equipment",
+      "name": "女皇的鞋子（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOES",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 15,
+        "luk": 15,
+        "matk": 1,
+        "speed": 10,
+        "jump": 7,
+        "def": 50,
+        "mdef": 50,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_gloves_magician",
+      "kind": "equipment",
+      "name": "女皇的手套（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GLOVES",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 16,
+        "luk": 16,
+        "hp": 350,
+        "matk": 5,
+        "def": 30,
+        "mdef": 30,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_cape_magician",
+      "kind": "equipment",
+      "name": "女皇的披風（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CAPE",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 7,
+        "luk": 7,
+        "matk": 1,
+        "speed": 10,
+        "jump": 5,
+        "def": 100,
+        "mdef": 100,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoulder_magician",
+      "kind": "equipment",
+      "name": "女皇的肩膀（法師）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOULDERPAD",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 11,
+        "dex": 11,
+        "int": 11,
+        "luk": 11,
+        "atk": 7,
+        "matk": 7,
+        "def": 100,
+        "mdef": 100,
+        "upgradeSlots": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_wand",
+      "kind": "equipment",
+      "name": "女皇的短杖",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "WAND",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 35,
+        "luk": 20,
+        "atk": 95,
+        "matk": 161,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_staff",
+      "kind": "equipment",
+      "name": "女皇的長杖",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "STAFF",
+      "level": 140,
+      "jobs": [
+        "MAGICIAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "int": 35,
+        "luk": 20,
+        "atk": 101,
+        "matk": 163,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_hat_bowman",
+      "kind": "equipment",
+      "name": "混沌・高貴的帽子（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 40,
+        "str": 40,
+        "hp": 360,
+        "mp": 360,
+        "atk": 2,
+        "def": 300,
+        "mdef": 300,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_top_bowman",
+      "kind": "equipment",
+      "name": "混沌・鷹眼上衣（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 30,
+        "str": 30,
+        "atk": 2,
+        "def": 135,
+        "mdef": 135,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_bottom_bowman",
+      "kind": "equipment",
+      "name": "混沌・黃蜘蛛褲子（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 30,
+        "str": 30,
+        "atk": 2,
+        "def": 135,
+        "mdef": 135,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_bow",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾弓",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOW",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 40,
+        "str": 40,
+        "atk": 160,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_crossbow",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾弩",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CROSSBOW",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 40,
+        "str": 40,
+        "atk": 164,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_hat_bowman",
+      "kind": "equipment",
+      "name": "普通・高貴的帽子（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 20,
+        "str": 20,
+        "hp": 180,
+        "mp": 180,
+        "atk": 1,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_top_bowman",
+      "kind": "equipment",
+      "name": "普通・鷹眼上衣（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 15,
+        "str": 15,
+        "atk": 1,
+        "def": 68,
+        "mdef": 68,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_bottom_bowman",
+      "kind": "equipment",
+      "name": "普通・黃蜘蛛褲子（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 15,
+        "str": 15,
+        "atk": 1,
+        "def": 68,
+        "mdef": 68,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_bow",
+      "kind": "equipment",
+      "name": "普通・夫尼爾弓",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOW",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 20,
+        "str": 20,
+        "atk": 120,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_crossbow",
+      "kind": "equipment",
+      "name": "普通・夫尼爾弩",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CROSSBOW",
+      "level": 150,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 20,
+        "str": 20,
+        "atk": 123,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "empress_hat_bowman",
+      "kind": "equipment",
+      "name": "女皇的帽子（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 25,
+        "str": 25,
+        "hp": 300,
+        "mp": 300,
+        "atk": 1,
+        "def": 250,
+        "mdef": 250,
+        "upgradeSlots": 11
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_overall_bowman",
+      "kind": "equipment",
+      "name": "女皇的套服（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "OVERALL",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 30,
+        "str": 30,
+        "atk": 2,
+        "def": 225,
+        "mdef": 225,
+        "upgradeSlots": 13
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoes_bowman",
+      "kind": "equipment",
+      "name": "女皇的鞋子（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOES",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 15,
+        "str": 15,
+        "atk": 1,
+        "speed": 10,
+        "jump": 7,
+        "def": 85,
+        "mdef": 85,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_gloves_bowman",
+      "kind": "equipment",
+      "name": "女皇的手套（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GLOVES",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 16,
+        "str": 16,
+        "hp": 350,
+        "atk": 5,
+        "def": 50,
+        "mdef": 50,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_cape_bowman",
+      "kind": "equipment",
+      "name": "女皇的披風（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CAPE",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 7,
+        "str": 7,
+        "atk": 1,
+        "speed": 10,
+        "jump": 5,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoulder_bowman",
+      "kind": "equipment",
+      "name": "女皇的肩膀（弓箭手）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOULDERPAD",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 11,
+        "dex": 11,
+        "int": 11,
+        "luk": 11,
+        "atk": 7,
+        "matk": 7,
+        "def": 100,
+        "mdef": 100,
+        "upgradeSlots": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_bow",
+      "kind": "equipment",
+      "name": "女皇的弓",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOW",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 35,
+        "str": 20,
+        "atk": 128,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_crossbow",
+      "kind": "equipment",
+      "name": "女皇的弩",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CROSSBOW",
+      "level": 140,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "dex": 35,
+        "str": 20,
+        "atk": 131,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_hat_thief",
+      "kind": "equipment",
+      "name": "混沌・高貴的帽子（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 40,
+        "dex": 40,
+        "hp": 360,
+        "mp": 360,
+        "atk": 2,
+        "def": 300,
+        "mdef": 300,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_top_thief",
+      "kind": "equipment",
+      "name": "混沌・鷹眼上衣（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 135,
+        "mdef": 135,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_bottom_thief",
+      "kind": "equipment",
+      "name": "混沌・黃蜘蛛褲子（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 135,
+        "mdef": 135,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_dagger",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾短劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "DAGGER",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 40,
+        "dex": 40,
+        "atk": 160,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_claw",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾拳套",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CLAW",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 40,
+        "dex": 40,
+        "atk": 86,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_hat_thief",
+      "kind": "equipment",
+      "name": "普通・高貴的帽子（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 20,
+        "dex": 20,
+        "hp": 180,
+        "mp": 180,
+        "atk": 1,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_top_thief",
+      "kind": "equipment",
+      "name": "普通・鷹眼上衣（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 15,
+        "dex": 15,
+        "atk": 1,
+        "def": 68,
+        "mdef": 68,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_bottom_thief",
+      "kind": "equipment",
+      "name": "普通・黃蜘蛛褲子（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 15,
+        "dex": 15,
+        "atk": 1,
+        "def": 68,
+        "mdef": 68,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_dagger",
+      "kind": "equipment",
+      "name": "普通・夫尼爾短劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "DAGGER",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 20,
+        "dex": 20,
+        "atk": 120,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_claw",
+      "kind": "equipment",
+      "name": "普通・夫尼爾拳套",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CLAW",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 20,
+        "dex": 20,
+        "atk": 65,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "empress_hat_thief",
+      "kind": "equipment",
+      "name": "女皇的帽子（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 25,
+        "dex": 25,
+        "hp": 300,
+        "mp": 300,
+        "atk": 1,
+        "def": 250,
+        "mdef": 250,
+        "upgradeSlots": 11
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_overall_thief",
+      "kind": "equipment",
+      "name": "女皇的套服（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "OVERALL",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 225,
+        "mdef": 225,
+        "upgradeSlots": 13
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoes_thief",
+      "kind": "equipment",
+      "name": "女皇的鞋子（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOES",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 15,
+        "dex": 15,
+        "atk": 1,
+        "speed": 10,
+        "jump": 7,
+        "def": 85,
+        "mdef": 85,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_gloves_thief",
+      "kind": "equipment",
+      "name": "女皇的手套（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GLOVES",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 16,
+        "dex": 16,
+        "hp": 350,
+        "atk": 5,
+        "def": 50,
+        "mdef": 50,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_cape_thief",
+      "kind": "equipment",
+      "name": "女皇的披風（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CAPE",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 7,
+        "dex": 7,
+        "atk": 1,
+        "speed": 10,
+        "jump": 5,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoulder_thief",
+      "kind": "equipment",
+      "name": "女皇的肩膀（盜賊）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOULDERPAD",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 11,
+        "dex": 11,
+        "int": 11,
+        "luk": 11,
+        "atk": 7,
+        "matk": 7,
+        "def": 100,
+        "mdef": 100,
+        "upgradeSlots": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_dagger",
+      "kind": "equipment",
+      "name": "女皇的短劍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "DAGGER",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 35,
+        "dex": 20,
+        "atk": 128,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_claw",
+      "kind": "equipment",
+      "name": "女皇的拳套",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CLAW",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 35,
+        "dex": 20,
+        "atk": 69,
+        "attackSpeed": 4,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_hat_pirate",
+      "kind": "equipment",
+      "name": "混沌・高貴的帽子（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "hp": 360,
+        "mp": 360,
+        "atk": 2,
+        "def": 300,
+        "mdef": 300,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_top_pirate",
+      "kind": "equipment",
+      "name": "混沌・鷹眼上衣（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 135,
+        "mdef": 135,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_bottom_pirate",
+      "kind": "equipment",
+      "name": "混沌・黃蜘蛛褲子（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 135,
+        "mdef": 135,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_knuckle",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾指虎",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "KNUCKLE",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 128,
+        "attackSpeed": 5,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_chaos_weapon_gun",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾火槍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GUN",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 40,
+        "dex": 40,
+        "atk": 125,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_hat_pirate",
+      "kind": "equipment",
+      "name": "普通・高貴的帽子（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "hp": 180,
+        "mp": 180,
+        "atk": 1,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 12
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_top_pirate",
+      "kind": "equipment",
+      "name": "普通・鷹眼上衣（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "TOP",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 15,
+        "dex": 15,
+        "atk": 1,
+        "def": 68,
+        "mdef": 68,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_bottom_pirate",
+      "kind": "equipment",
+      "name": "普通・黃蜘蛛褲子（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "BOTTOM",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 15,
+        "dex": 15,
+        "atk": 1,
+        "def": 68,
+        "mdef": 68,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "無視防禦 +3%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_knuckle",
+      "kind": "equipment",
+      "name": "普通・夫尼爾指虎",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "KNUCKLE",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 96,
+        "attackSpeed": 5,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "ra_normal_weapon_gun",
+      "kind": "equipment",
+      "name": "普通・夫尼爾火槍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GUN",
+      "level": 150,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 20,
+        "dex": 20,
+        "atk": 94,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "untradeable": true
+    },
+    {
+      "id": "empress_hat_pirate",
+      "kind": "equipment",
+      "name": "女皇的帽子（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "HAT",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 25,
+        "dex": 25,
+        "hp": 300,
+        "mp": 300,
+        "atk": 1,
+        "def": 250,
+        "mdef": 250,
+        "upgradeSlots": 11
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_overall_pirate",
+      "kind": "equipment",
+      "name": "女皇的套服（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "OVERALL",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 30,
+        "dex": 30,
+        "atk": 2,
+        "def": 225,
+        "mdef": 225,
+        "upgradeSlots": 13
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoes_pirate",
+      "kind": "equipment",
+      "name": "女皇的鞋子（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOES",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 15,
+        "dex": 15,
+        "atk": 1,
+        "speed": 10,
+        "jump": 7,
+        "def": 85,
+        "mdef": 85,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_gloves_pirate",
+      "kind": "equipment",
+      "name": "女皇的手套（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GLOVES",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 16,
+        "dex": 16,
+        "hp": 350,
+        "atk": 5,
+        "def": 50,
+        "mdef": 50,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_cape_pirate",
+      "kind": "equipment",
+      "name": "女皇的披風（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "CAPE",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 7,
+        "dex": 7,
+        "atk": 1,
+        "speed": 10,
+        "jump": 5,
+        "def": 150,
+        "mdef": 150,
+        "upgradeSlots": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_shoulder_pirate",
+      "kind": "equipment",
+      "name": "女皇的肩膀（海盜）",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "SHOULDERPAD",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 11,
+        "dex": 11,
+        "int": 11,
+        "luk": 11,
+        "atk": 7,
+        "matk": 7,
+        "def": 100,
+        "mdef": 100,
+        "upgradeSlots": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_knuckle",
+      "kind": "equipment",
+      "name": "女皇的指虎",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "KNUCKLE",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 102,
+        "attackSpeed": 5,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true
+    },
+    {
+      "id": "empress_weapon_gun",
+      "kind": "equipment",
+      "name": "女皇的火槍",
+      "sourceName": "露塔必思／西格諾斯（原作數值照 maplestorywiki；台版名稱待確認）",
+      "type": "GUN",
+      "level": 140,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "str": 35,
+        "dex": 20,
+        "atk": 100,
+        "attackSpeed": 6,
+        "upgradeSlots": 9
       },
       "acquisition": {
         "monsters": [],
