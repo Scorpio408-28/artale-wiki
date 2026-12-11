@@ -70785,7 +70785,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%（原作假人換算，暫定）"
     }
   ],
-  "version": "1.9.9",
+  "version": "1.9.10",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
@@ -77630,8 +77630,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%",
-      "untradeable": true
+      "effect": "無視防禦 +10%"
     },
     {
       "id": "ra_chaos_top_warrior",
@@ -77663,8 +77662,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_bottom_warrior",
@@ -77696,8 +77694,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_weapon_one_handed_sword",
@@ -77728,8 +77725,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_one_handed_axe",
@@ -77760,8 +77756,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_one_handed_blunt_weapon",
@@ -77792,8 +77787,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_two_handed_sword",
@@ -77824,8 +77818,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_two_handed_axe",
@@ -77856,8 +77849,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_two_handed_blunt_weapon",
@@ -77888,8 +77880,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_spear",
@@ -77920,8 +77911,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_polearm",
@@ -77952,8 +77942,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_normal_hat_warrior",
@@ -77987,8 +77976,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_normal_top_warrior",
@@ -78020,8 +78008,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_bottom_warrior",
@@ -78053,8 +78040,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_weapon_one_handed_sword",
@@ -78085,8 +78071,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_one_handed_axe",
@@ -78117,8 +78102,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_one_handed_blunt_weapon",
@@ -78149,8 +78133,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_two_handed_sword",
@@ -78181,8 +78164,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_two_handed_axe",
@@ -78213,8 +78195,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_two_handed_blunt_weapon",
@@ -78245,8 +78226,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_spear",
@@ -78277,8 +78257,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_polearm",
@@ -78309,8 +78288,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "empress_hat_warrior",
@@ -78343,8 +78321,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_overall_warrior",
@@ -78375,8 +78352,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoes_warrior",
@@ -78409,8 +78385,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_gloves_warrior",
@@ -78442,8 +78417,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_cape_warrior",
@@ -78476,8 +78450,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoulder_warrior",
@@ -78511,8 +78484,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_one_handed_sword",
@@ -78542,8 +78514,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_one_handed_axe",
@@ -78573,8 +78544,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_one_handed_blunt_weapon",
@@ -78604,8 +78574,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_two_handed_sword",
@@ -78635,8 +78604,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_two_handed_axe",
@@ -78666,8 +78634,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_two_handed_blunt_weapon",
@@ -78697,8 +78664,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_spear",
@@ -78728,8 +78694,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_polearm",
@@ -78759,8 +78724,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "ra_chaos_hat_magician",
@@ -78794,8 +78758,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%",
-      "untradeable": true
+      "effect": "無視防禦 +10%"
     },
     {
       "id": "ra_chaos_top_magician",
@@ -78827,8 +78790,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_bottom_magician",
@@ -78860,8 +78822,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_weapon_wand",
@@ -78893,8 +78854,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_staff",
@@ -78926,8 +78886,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_normal_hat_magician",
@@ -78961,8 +78920,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_normal_top_magician",
@@ -78994,8 +78952,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_bottom_magician",
@@ -79027,8 +78984,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_weapon_wand",
@@ -79060,8 +79016,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_staff",
@@ -79093,8 +79048,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "empress_hat_magician",
@@ -79127,8 +79081,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_overall_magician",
@@ -79159,8 +79112,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoes_magician",
@@ -79193,8 +79145,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_gloves_magician",
@@ -79226,8 +79177,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_cape_magician",
@@ -79260,8 +79210,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoulder_magician",
@@ -79295,8 +79244,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_wand",
@@ -79327,8 +79275,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_staff",
@@ -79359,8 +79306,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "ra_chaos_hat_bowman",
@@ -79394,8 +79340,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%",
-      "untradeable": true
+      "effect": "無視防禦 +10%"
     },
     {
       "id": "ra_chaos_top_bowman",
@@ -79427,8 +79372,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_bottom_bowman",
@@ -79460,8 +79404,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_weapon_bow",
@@ -79492,8 +79435,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_crossbow",
@@ -79524,8 +79466,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_normal_hat_bowman",
@@ -79559,8 +79500,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_normal_top_bowman",
@@ -79592,8 +79532,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_bottom_bowman",
@@ -79625,8 +79564,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_weapon_bow",
@@ -79657,8 +79595,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_crossbow",
@@ -79689,8 +79626,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "empress_hat_bowman",
@@ -79723,8 +79659,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_overall_bowman",
@@ -79755,8 +79690,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoes_bowman",
@@ -79789,8 +79723,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_gloves_bowman",
@@ -79822,8 +79755,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_cape_bowman",
@@ -79856,8 +79788,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoulder_bowman",
@@ -79891,8 +79822,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_bow",
@@ -79922,8 +79852,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_crossbow",
@@ -79953,8 +79882,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "ra_chaos_hat_thief",
@@ -79988,8 +79916,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%",
-      "untradeable": true
+      "effect": "無視防禦 +10%"
     },
     {
       "id": "ra_chaos_top_thief",
@@ -80021,8 +79948,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_bottom_thief",
@@ -80054,8 +79980,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_weapon_dagger",
@@ -80086,8 +80011,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_claw",
@@ -80118,8 +80042,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_normal_hat_thief",
@@ -80153,8 +80076,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_normal_top_thief",
@@ -80186,8 +80108,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_bottom_thief",
@@ -80219,8 +80140,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_weapon_dagger",
@@ -80251,8 +80171,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_claw",
@@ -80283,8 +80202,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "empress_hat_thief",
@@ -80317,8 +80235,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_overall_thief",
@@ -80349,8 +80266,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoes_thief",
@@ -80383,8 +80299,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_gloves_thief",
@@ -80416,8 +80331,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_cape_thief",
@@ -80450,8 +80364,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoulder_thief",
@@ -80485,8 +80398,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_dagger",
@@ -80516,8 +80428,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_claw",
@@ -80547,8 +80458,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "ra_chaos_hat_pirate",
@@ -80582,8 +80492,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%",
-      "untradeable": true
+      "effect": "無視防禦 +10%"
     },
     {
       "id": "ra_chaos_top_pirate",
@@ -80615,8 +80524,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_bottom_pirate",
@@ -80648,8 +80556,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_chaos_weapon_knuckle",
@@ -80680,8 +80587,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_chaos_weapon_gun",
@@ -80712,8 +80618,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
     },
     {
       "id": "ra_normal_hat_pirate",
@@ -80747,8 +80652,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%",
-      "untradeable": true
+      "effect": "無視防禦 +5%"
     },
     {
       "id": "ra_normal_top_pirate",
@@ -80780,8 +80684,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_bottom_pirate",
@@ -80813,8 +80716,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%",
-      "untradeable": true
+      "effect": "無視防禦 +3%"
     },
     {
       "id": "ra_normal_weapon_knuckle",
@@ -80845,8 +80747,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "ra_normal_weapon_gun",
@@ -80877,8 +80778,7 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
-      "untradeable": true
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
     },
     {
       "id": "empress_hat_pirate",
@@ -80911,8 +80811,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_overall_pirate",
@@ -80943,8 +80842,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoes_pirate",
@@ -80977,8 +80875,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_gloves_pirate",
@@ -81010,8 +80907,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_cape_pirate",
@@ -81044,8 +80940,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_shoulder_pirate",
@@ -81079,8 +80974,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_knuckle",
@@ -81110,8 +81004,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "empress_weapon_gun",
@@ -81141,8 +81034,7 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true,
-      "untradeable": true
+      "custom": true
     },
     {
       "id": "katara_20",
