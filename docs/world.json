@@ -61201,6 +61201,9 @@
           "blackWater": 0.4
         }
       ],
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true,
       "attackTypes": [
         "physical",
@@ -61471,6 +61474,9 @@
           "chance": 0.2
         }
       ],
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true,
       "attackTypes": [
         "physical",
@@ -61619,6 +61625,9 @@
           "chance": 0.2
         }
       ],
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true,
       "attackTypes": [
         "physical",
@@ -61731,6 +61740,9 @@
           "chance": 0.1
         }
       ],
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true,
       "attackTypes": [
         "physical",
@@ -61949,6 +61961,9 @@
         "magic"
       ],
       "attackTypeSource": "阿泰爾招式有物理與魔法（玩家攻略）；文字版暫定物理／魔法交替，威力沿用attack",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true
     },
     "krexel": {
@@ -62173,6 +62188,9 @@
         "magic"
       ],
       "attackTypeSource": "阿泰爾招式有物理與魔法（玩家攻略）；文字版暫定物理／魔法交替，威力沿用attack",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true
     },
     "arkarium": {
@@ -62386,6 +62404,9 @@
         "magic"
       ],
       "attackTypeSource": "阿泰爾招式有物理與魔法（玩家攻略）；文字版暫定物理／魔法交替，威力沿用attack",
+      "maxMembers": 6,
+      "lives": 5,
+      "timeLimitMs": 1800000,
       "boss": true
     },
     "pierre": {
@@ -70785,7 +70806,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%"
     }
   ],
-  "version": "1.10.4",
+  "version": "1.11.0",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
