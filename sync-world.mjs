@@ -35,6 +35,8 @@ const gearPrices = Object.fromEntries(Object.entries(source.items)
 // 照圖鑑的格式輸出，資料站裝備頁併進清單；另附特殊效果、能不能交易。
 const statsModule = await load('src/stats.js').catch(() => null);
 const market = await load('src/market.js').catch(() => null);
+const gearSets = await load('src/gear-sets.js').catch(() => null);
+const { shopSells } = source;
 const ALL_JOBS = ['BEGINNER', 'WARRIOR', 'MAGICIAN', 'BOWMAN', 'THIEF', 'PIRATE'];
 const customEquipment = Object.entries(source.items)
   .filter(([id, item]) => !id.startsWith('eq_') && item.category === 'equip' && !item.ammo)
@@ -42,12 +44,22 @@ const customEquipment = Object.entries(source.items)
     level: item.level || 0, jobs: item.jobs?.length ? item.jobs : ALL_JOBS, requirements: item.requirements || {}, stats: item.stats || {},
     acquisition: { monsters: [], npcs: [], quests: [] }, custom: true,
     ...(item.effects && statsModule?.effectText ? { effect: statsModule.effectText(item.effects) } : {}),
-    ...(market?.tradeable && !market.tradeable(id) ? { untradeable: true } : {}) }));
-// 遊戲自己加的卷軸（突襲王掉的戒指卷軸，社群圖鑑沒有）：資料站卷軸頁併進清單。
+    ...(market?.tradeable && !market.tradeable(id) ? { untradeable: true } : {}),
+    // 影舞者專用（雙刀）、套裝效果、文字版商店售價（低等雙刀等）與 NPC 收購價。
+    ...(item.shadowOnly ? { shadowOnly: true } : {}),
+    ...(item.set && gearSets?.setItemText ? { setText: gearSets.setItemText(id, (item.jobs || []).includes('MAGICIAN')) } : {}),
+    ...(shopSells?.(item) ? { shopPrice: item.price } : {}), sellPrice: sellPrice(item) }));
+// 遊戲自己加的卷軸（社群圖鑑沒有的：戒指卷軸、雙刀卷軸、超級攻擊卷軸、混沌卷軸、白衣卷軸、純白卷軸、真．極電、RED、潛能卷軸）：
+// 資料站卷軸頁併進清單；成功率照遊戲的 scrollChance（名稱沒寫成功率的也對）。
+const catalogScroll = id => /^sc_[0-9a-f]{12}$/.test(id);
+const scrollType = item => item.catalogType || (item.highScroll ? (item.highScroll === 'weapon' ? 'ALL WEAPONS' : 'ALL ARMOR') : item.slot === 'special' ? 'POTENTIAL' : 'ALL EQUIPMENT');
 const customScrolls = Object.entries(source.items)
-  .filter(([, item]) => item.slot === 'scroll' && item.raidOnly)
-  .map(([id, item]) => ({ id, kind: 'scrolls', name: item.name, sourceName: item.source || '文字版自訂', type: item.catalogType,
-    stats: item.scrollStats || {}, acquisition: { monsters: [], npcs: [], quests: [] }, custom: true }));
+  .filter(([id, item]) => ((item.slot === 'scroll' || item.slot === 'white_scroll') && !catalogScroll(id)) || /^potential_ticket_\d$/.test(id))
+  .map(([id, item]) => ({ id, kind: 'scrolls', name: item.name, sourceName: item.source || '文字版自訂', type: scrollType(item),
+    stats: item.scrollStats || {}, acquisition: { monsters: [], npcs: [], quests: [] }, custom: true,
+    ...(item.scrollChance !== undefined ? { chance: item.scrollChance } : /^potential_ticket_/.test(id) ? { chance: 1 } : {}),
+    ...(item.description ? { description: item.description } : {}),
+    ...(market?.tradeable && !market.tradeable(id) ? { untradeable: true } : {}) }));
 const previousSkills = new Map(existing.skills.map(skill => [skill.id, skill]));
 const skillCatalog = Object.entries(skills).map(([id, skill]) => {
   const first = skillDetails(id, 1);
@@ -65,6 +77,8 @@ const skillCatalog = Object.entries(skills).map(([id, skill]) => {
     // 四轉：沒技能書時的上限、技能書在阿泰爾從哪來（資料站給玩家查）。
     ...(skill.masterLevel !== undefined ? { masterLevel: skill.masterLevel } : {}),
     ...(skill.books ? { books: skill.books } : {}),
+    // 騎士團、影舞者的四轉書來源比照哪一招冒險家技能（職業頁技能書表加註）。
+    ...(skill.bookLike ? { bookLike: skill.bookLike } : {}),
     ...(skill.inert ? { inert: true } : {}),
     // 說明一律用滿級的最新文字；遊戲沒有說明文字的才沿用資料站舊的。
     ...(skill.effect || previousSkills.get(id)?.description ? { description: skill.effect ? skill.effect(skill.maxLevel) : previousSkills.get(id).description } : {})
@@ -90,6 +104,9 @@ const world = {
   fieldBosses: source.fieldBosses,
   customEquipment,
   customScrolls,
+  // 首頁「裝備資料／卷軸資料」的筆數：社群圖鑑＋文字版自訂。
+  catalogCounts: (catalog => ({ equipment: catalog.equipment.length + customEquipment.length, scrolls: catalog.scrolls.length + customScrolls.length }))(
+    JSON.parse(readFileSync(new URL('./docs/catalog.json', import.meta.url), 'utf8'))),
   ...(source.RING_BOX_ODDS ? { ringBox: source.RING_BOX_ODDS } : {}),
   ...(skillBooks ? { skillBooks: { zakum: skillBooks.ZAKUM_BOOKS, custom: skillBooks.CUSTOM_UNLOCKS, success: skillBooks.BOOK_SUCCESS, needLevel: skillBooks.BOOK_NEED_LEVEL,
     ...(skillBooks.BOOK_SOURCES ? { sources: skillBooks.BOOK_SOURCES, mobRate: skillBooks.BOOK_MOB_RATE, bossRate: skillBooks.BOOK_BOSS_RATE } : {}) } } : {}),

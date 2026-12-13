@@ -68778,6 +68778,7 @@
         "20": "闇黑龍王",
         "30": "未找到"
       },
+      "bookLike": "maple_warrior",
       "description": "自己與隊友 STR、DEX、INT、LUK 各 +15%（只算自己配的能力值，不含裝備），持續 900 秒（跟楓葉祝福算同一種，不疊加）"
     },
     {
@@ -68801,6 +68802,7 @@
         "20": "幼龍守護者",
         "30": "困難拉圖斯、化石龍長老"
       },
+      "bookLike": "advanced_combo",
       "description": "所有攻擊傷害 +20%（迴響 20 層，每層 +1%；文字版常駐滿層）"
     },
     {
@@ -68821,6 +68823,7 @@
         "20": "化石龍長老",
         "30": "噴火龍、利里諾斯"
       },
+      "bookLike": "achilles",
       "description": "被打時 60% 機率把那下傷害的 200% 反彈給怪物（一次最多怪物 HP 10%）"
     },
     {
@@ -68846,6 +68849,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
+      "bookLike": "enrage",
       "description": "一次打 6 隻，每隻 2 下"
     },
     {
@@ -68870,6 +68874,7 @@
         "20": "海怒斯、雙刀龍戰士",
         "30": "海怒斯"
       },
+      "bookLike": "rush",
       "description": "單體 3 下"
     },
     {
@@ -68891,6 +68896,7 @@
         "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
         "30": "殘暴炎魔、海怒斯、化石龍長老"
       },
+      "bookLike": "sharp_eyes",
       "description": "自己與隊友的聖屬性攻擊傷害 +10%，持續 300 秒（同地圖隊友、分身輔助也吃得到）"
     },
     {
@@ -69230,6 +69236,7 @@
         "20": "拉圖斯",
         "30": "無（最高 20）"
       },
+      "bookLike": "infinity",
       "description": "火屬性魔法熟練度 +10%；燃燒 30% 機率爆擊（召喚獸、火牢術屏障的熟練度不加）"
     },
     {
@@ -69250,6 +69257,7 @@
         "20": "噴火龍、雙刀龍戰士",
         "30": "拉圖斯、萊伊卡"
       },
+      "bookLike": "fire_demon",
       "description": "每場戰鬥開頭對這批怪放一次火（基礎攻擊力 80，火屬性）；學會烈焰智慧後 100% 機率燃燒 20 秒（要學會瞬間移動）"
     },
     {
@@ -69271,6 +69279,7 @@
         "20": "拉圖斯",
         "30": "海怒斯、殘暴炎魔"
       },
+      "bookLike": "infinity",
       "description": "自己與隊友最終傷害 +20%，持續 40 秒，冷卻 420 秒（不消耗魔法石；分身輔助時常駐）"
     },
     {
@@ -69296,6 +69305,7 @@
         "20": "海怒斯、黑翼龍",
         "30": "海怒斯"
       },
+      "bookLike": "big_bang",
       "description": "火屬性，一次打 6 隻，每隻 2 下；學會烈焰智慧後 100% 機率燃燒 5 秒"
     },
     {
@@ -69316,6 +69326,7 @@
         "20": "噴火龍、雙刀龍戰士",
         "30": "拉圖斯、萊伊卡"
       },
+      "bookLike": "fire_demon",
       "description": "燃燒基礎攻擊力提高到 48；火牢術屏障 50% 機率爆擊、爆擊傷害 250%（文字版換算成屏障持續傷害的期望值）"
     },
     {
@@ -69340,6 +69351,7 @@
         "20": "幼年龍",
         "30": "困難拉圖斯"
       },
+      "bookLike": "ifrit",
       "description": "召喚烈焰水靈，火屬性魔法攻擊力 200，打中的怪燃燒 20 秒，持續 300 秒（文字版：每回合追加一次魔法攻擊；不消耗召喚石）"
     },
     {
@@ -69569,6 +69581,7 @@
         "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
         "30": "無（最高 20）"
       },
+      "bookLike": "sharp_eyes",
       "description": "移動速度上限 +20（找怪更快）"
     },
     {
@@ -69593,6 +69606,7 @@
         "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
         "30": "無（最高 20）"
       },
+      "bookLike": "sharp_eyes",
       "description": "自己攻擊速度再 +2 段（和快速之箭疊加，最快 2 段），持續 300 秒（只有自己）"
     },
     {
@@ -69616,6 +69630,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
+      "bookLike": "snipe",
       "description": "暴風不再召喚，改成爆擊率 +10%、爆擊傷害 +30%；用疾風光速神弩、疾風掃射時阿爾法每 3 秒一起攻擊（文字版換算成這兩招傷害 +33.3%；不消耗召喚石）"
     },
     {
@@ -69644,6 +69659,7 @@
         "20": "幼龍保護者",
         "30": "困難拉圖斯、拉圖斯"
       },
+      "bookLike": "hurricane",
       "description": "一次打 6 隻；阿爾法開著才能用"
     },
     {
@@ -69671,6 +69687,7 @@
         "20": "幼龍保護者",
         "30": "困難拉圖斯、拉圖斯"
       },
+      "bookLike": "hurricane",
       "description": "單體 3 下；阿爾法開著才能用"
     },
     {
@@ -69888,6 +69905,7 @@
         "20": "殘暴炎魔、海怒斯、尖鼻鯊魚",
         "30": "無（最高 20）"
       },
+      "bookLike": "sharp_eyes",
       "description": "拳套熟練度 60%、命中 +20（和精準暗器取高，不相加）"
     },
     {
@@ -69911,6 +69929,7 @@
         "20": "化石龍",
         "30": "困難拉圖斯"
       },
+      "bookLike": "ninja_storm",
       "description": "黑暗雷鳥不再召喚，改成：蝙蝠爆擊率 +20%；擊倒時 60% 機率多一隻蝙蝠（文字版換算成蝙蝠平均多 0.6 隻）"
     },
     {
@@ -69931,6 +69950,7 @@
         "20": "海怒斯、維京、致命烏賊怪",
         "30": "無（最高 20）"
       },
+      "bookLike": "ninja_ambush_nl",
       "description": "暗影蝙蝠隻數上限 +3、蝙蝠傷害 +100%"
     },
     {
@@ -69951,6 +69971,7 @@
         "20": "海怒斯、黑翼龍",
         "30": "海怒斯、寒霜冰龍、多多"
       },
+      "bookLike": "shadow_shifter",
       "description": "30% 機率完全閃過怪物的攻擊，閃過後下一次攻擊必定爆擊"
     },
     {
@@ -69976,6 +69997,7 @@
         "20": "化石龍",
         "30": "困難拉圖斯"
       },
+      "bookLike": "ninja_storm",
       "description": "一次打 6 隻，劇毒之後每回合扣這下傷害的 60%（野王、突襲王也有效，不會毒死）"
     },
     {
@@ -70000,6 +70022,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
+      "bookLike": "triple_throw",
       "description": "單體 5 鏢，每鏢 316%"
     },
     {
@@ -70240,6 +70263,7 @@
         "20": "拉圖斯、寒霜冰龍、雙刀龍戰士、悔恨的守護兵",
         "30": "殘暴炎魔、悔恨的守護兵"
       },
+      "bookLike": "power_stance",
       "description": "打王（野王、突襲王）傷害 +20%"
     },
     {
@@ -70263,6 +70287,7 @@
         "20": "海怒斯、化石龍",
         "30": "無（最高 20）"
       },
+      "bookLike": "speed_infusion_buc",
       "description": "閃電不再召喚，改成：閃光擊打 6 隻、傷害再 +30 個百分點"
     },
     {
@@ -70287,6 +70312,7 @@
         "20": "海怒斯、多多、藍色雙角龍",
         "30": "拉圖斯"
       },
+      "bookLike": "barrage",
       "description": "單體 6 下"
     },
     {
@@ -70312,6 +70338,7 @@
         "20": "海怒斯、維京",
         "30": "噴火龍、烏賊怪"
       },
+      "bookLike": "dragon_strike",
       "description": "一次打 6 隻"
     },
     {
@@ -70336,6 +70363,7 @@
         "20": "海怒斯、多多、藍色雙角龍",
         "30": "拉圖斯"
       },
+      "bookLike": "barrage",
       "description": "衝刺突襲，單體 1 下（決定 18）"
     },
     {
@@ -70356,6 +70384,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
+      "bookLike": "time_leap",
       "description": "受到魔法攻擊時，回復扣掉 HP 的 40% 為 MP"
     },
     {
@@ -70718,6 +70747,7 @@
         "20": "萊伊卡、化石龍長老",
         "30": "拉圖斯"
       },
+      "bookLike": "boomerang_step",
       "description": "一次打 6 隻，每隻 3 下"
     },
     {
@@ -70742,6 +70772,7 @@
         "20": "格瑞芬多、幼年龍",
         "30": "困難拉圖斯、忘卻的守護隊長"
       },
+      "bookLike": "assassinate",
       "description": "單體 6 下，無視怪物物防 20%"
     },
     {
@@ -70767,6 +70798,7 @@
         "20": "殘暴炎魔",
         "30": "闇黑龍王"
       },
+      "bookLike": "smokescreen",
       "description": "扣自己目前 HP 的 20%，一次打 8 隻；一般怪 15% 機率直接擊倒（野王、突襲王不會）；之後 40 秒造成的傷害 +40%；冷卻 90 秒"
     },
     {
@@ -70792,6 +70824,7 @@
         "20": "海怒斯、維京、致命烏賊怪",
         "30": "海怒斯"
       },
+      "bookLike": "ninja_ambush_sh",
       "description": "一次打 10 隻（一場最多 6 隻），冷卻 4 秒"
     },
     {
@@ -70812,6 +70845,7 @@
         "20": "無（最高 10）",
         "30": "無（最高 10）"
       },
+      "bookLike": "boomerang_step",
       "description": "爆擊率 +25%、爆擊傷害 +20%"
     },
     {
@@ -70833,6 +70867,7 @@
         "20": "海怒斯、黑翼龍",
         "30": "海怒斯、寒霜冰龍、多多"
       },
+      "bookLike": "shadow_shifter_plus",
       "description": "物理攻擊 +30、打王（野王、突襲王）傷害 +20%，持續 210 秒"
     },
     {
@@ -70853,6 +70888,7 @@
         "20": "拉圖斯、雙刀龍戰士",
         "30": "殘暴炎魔、悔恨的守護兵"
       },
+      "bookLike": "venomous_stab",
       "description": "打中時 40% 機率中毒，每回合扣約一下傷害的 35%（不會毒死）"
     },
     {
@@ -70873,6 +70909,7 @@
         "20": "噴火龍、萊伊卡、幼龍守護者",
         "30": "困難拉圖斯"
       },
+      "bookLike": "taunt_sh",
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%"
     }
   ],
@@ -75902,7 +75939,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_gold_dragon_crown",
@@ -75933,7 +75971,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_blue_elemental_gloves",
@@ -75963,7 +76002,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_blue_elemental_shoes",
@@ -75994,7 +76034,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_red_hunter_hat",
@@ -76024,7 +76065,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_red_hunter_gloves",
@@ -76054,7 +76096,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_red_hunter_shoes",
@@ -76084,7 +76127,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_black_garina_shoes",
@@ -76114,7 +76158,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 121000
     },
     {
       "id": "ht_dragon_mace",
@@ -76142,7 +76187,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 126150
     },
     {
       "id": "ht_dragon_kreda",
@@ -76170,7 +76216,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "sellPrice": 125900
     },
     {
       "id": "horntail_necklace",
@@ -76209,7 +76256,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 144000
     },
     {
       "id": "horntail_wings",
@@ -76247,7 +76295,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 144000
     },
     {
       "id": "ring_dragon_slayer",
@@ -76285,7 +76334,8 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +10%"
+      "effect": "對野王／突襲王傷害 +10%",
+      "sellPrice": 100000
     },
     {
       "id": "ring_sage",
@@ -76323,7 +76373,8 @@
         "quests": []
       },
       "custom": true,
-      "effect": "經驗 +10%"
+      "effect": "經驗 +10%",
+      "sellPrice": 100000
     },
     {
       "id": "ring_lucky_star",
@@ -76359,7 +76410,8 @@
         "quests": []
       },
       "custom": true,
-      "effect": "掉寶率 +10%"
+      "effect": "掉寶率 +10%",
+      "sellPrice": 100000
     },
     {
       "id": "ring_berserker",
@@ -76395,7 +76447,8 @@
         "quests": []
       },
       "custom": true,
-      "effect": "爆擊傷害 +10%"
+      "effect": "爆擊傷害 +10%",
+      "sellPrice": 100000
     },
     {
       "id": "ring_phoenix",
@@ -76433,7 +76486,8 @@
         "quests": []
       },
       "custom": true,
-      "effect": "突襲陣亡時原地復活 1 次、陣亡不扣經驗"
+      "effect": "突襲陣亡時原地復活 1 次、陣亡不扣經驗",
+      "sellPrice": 100000
     },
     {
       "id": "papulatus_mark",
@@ -76474,7 +76528,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 169000
     },
     {
       "id": "dimension_earrings",
@@ -76513,7 +76568,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 144000
     },
     {
       "id": "epinea_shoulder",
@@ -76551,7 +76607,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 121000
     },
     {
       "id": "epinea_belt",
@@ -76590,7 +76647,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 121000
     },
     {
       "id": "krexel_eye_r_broken",
@@ -76633,7 +76691,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_eye_l_broken",
@@ -76676,7 +76735,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_leaf_broken",
@@ -76717,7 +76777,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_conqueror_broken",
@@ -76754,7 +76815,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_sealer_broken",
@@ -76791,7 +76853,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "mechanator_pendant_broken",
@@ -76833,7 +76896,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_earrings_broken",
@@ -76877,7 +76941,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_slayer_broken",
@@ -76916,7 +76981,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_liberator_broken",
@@ -76955,7 +77021,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "krexel_eye_r_fine",
@@ -76998,7 +77065,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_eye_l_fine",
@@ -77041,7 +77109,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_leaf_fine",
@@ -77083,7 +77152,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_conqueror_fine",
@@ -77120,7 +77190,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_sealer_fine",
@@ -77157,7 +77228,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "mechanator_pendant_fine",
@@ -77199,7 +77271,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_earrings_fine",
@@ -77243,7 +77316,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_slayer_fine",
@@ -77282,7 +77356,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_liberator_fine",
@@ -77321,7 +77396,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "krexel_eye_r_brilliant",
@@ -77364,7 +77440,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_eye_l_brilliant",
@@ -77407,7 +77484,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_leaf_brilliant",
@@ -77449,7 +77527,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_conqueror_brilliant",
@@ -77486,7 +77565,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "krexel_sealer_brilliant",
@@ -77523,7 +77603,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 225000
     },
     {
       "id": "mechanator_pendant_brilliant",
@@ -77565,7 +77646,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_earrings_brilliant",
@@ -77609,7 +77691,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_slayer_brilliant",
@@ -77648,7 +77731,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "arkarium_liberator_brilliant",
@@ -77687,7 +77771,8 @@
         "quests": []
       },
       "custom": true,
-      "untradeable": true
+      "untradeable": true,
+      "sellPrice": 289000
     },
     {
       "id": "ra_chaos_hat_warrior",
@@ -77721,7 +77806,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%"
+      "effect": "無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_top_warrior",
@@ -77753,7 +77840,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_bottom_warrior",
@@ -77785,7 +77874,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_one_handed_sword",
@@ -77816,7 +77907,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_one_handed_axe",
@@ -77847,7 +77940,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_one_handed_blunt_weapon",
@@ -77878,7 +77973,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_two_handed_sword",
@@ -77909,7 +78006,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_two_handed_axe",
@@ -77940,7 +78039,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_two_handed_blunt_weapon",
@@ -77971,7 +78072,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_spear",
@@ -78002,7 +78105,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_polearm",
@@ -78033,7 +78138,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_hat_warrior",
@@ -78067,7 +78174,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_top_warrior",
@@ -78099,7 +78208,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_bottom_warrior",
@@ -78131,7 +78242,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_one_handed_sword",
@@ -78162,7 +78275,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_one_handed_axe",
@@ -78193,7 +78308,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_one_handed_blunt_weapon",
@@ -78224,7 +78341,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_two_handed_sword",
@@ -78255,7 +78374,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_two_handed_axe",
@@ -78286,7 +78407,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_two_handed_blunt_weapon",
@@ -78317,7 +78440,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_spear",
@@ -78348,7 +78473,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_polearm",
@@ -78379,7 +78506,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "empress_hat_warrior",
@@ -78412,7 +78541,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_overall_warrior",
@@ -78443,7 +78574,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoes_warrior",
@@ -78476,7 +78609,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_gloves_warrior",
@@ -78508,7 +78643,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_cape_warrior",
@@ -78541,13 +78678,15 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoulder_warrior",
       "kind": "equipment",
       "name": "女皇的肩膀（劍士）",
-      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "sourceName": "西格諾斯掉落（10%，打倒時沒出局的隊員各自擲，掉自己職業的那件）",
       "type": "SHOULDERPAD",
       "level": 140,
       "jobs": [
@@ -78575,7 +78714,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_one_handed_sword",
@@ -78605,7 +78746,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_one_handed_axe",
@@ -78635,7 +78778,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_one_handed_blunt_weapon",
@@ -78665,7 +78810,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_two_handed_sword",
@@ -78695,7 +78842,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_two_handed_axe",
@@ -78725,7 +78874,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_two_handed_blunt_weapon",
@@ -78755,7 +78906,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_spear",
@@ -78785,7 +78938,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_polearm",
@@ -78815,7 +78970,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "ra_chaos_hat_magician",
@@ -78849,7 +79006,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%"
+      "effect": "無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・魔攻 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_top_magician",
@@ -78881,7 +79040,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・魔攻 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_bottom_magician",
@@ -78913,7 +79074,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・魔攻 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_wand",
@@ -78945,7 +79108,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・魔攻 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_staff",
@@ -78977,7 +79142,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・魔攻 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_hat_magician",
@@ -79011,7 +79178,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・魔攻 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_top_magician",
@@ -79043,7 +79212,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・魔攻 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_bottom_magician",
@@ -79075,7 +79246,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・魔攻 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_wand",
@@ -79107,7 +79280,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・魔攻 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_staff",
@@ -79139,7 +79314,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・魔攻 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "empress_hat_magician",
@@ -79172,7 +79349,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_overall_magician",
@@ -79203,7 +79382,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoes_magician",
@@ -79236,7 +79417,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_gloves_magician",
@@ -79268,7 +79451,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_cape_magician",
@@ -79301,13 +79486,15 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoulder_magician",
       "kind": "equipment",
       "name": "女皇的肩膀（法師）",
-      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "sourceName": "西格諾斯掉落（10%，打倒時沒出局的隊員各自擲，掉自己職業的那件）",
       "type": "SHOULDERPAD",
       "level": 140,
       "jobs": [
@@ -79335,7 +79522,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_wand",
@@ -79366,7 +79555,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_staff",
@@ -79397,7 +79588,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・魔攻 +15\n5 件：\n・全屬性 +25\n6 件：\n・魔攻 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・魔攻 +10",
+      "sellPrice": 196000
     },
     {
       "id": "ra_chaos_hat_bowman",
@@ -79431,7 +79624,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%"
+      "effect": "無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_top_bowman",
@@ -79463,7 +79658,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_bottom_bowman",
@@ -79495,7 +79692,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_bow",
@@ -79526,7 +79725,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_crossbow",
@@ -79557,7 +79758,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_hat_bowman",
@@ -79591,7 +79794,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_top_bowman",
@@ -79623,7 +79828,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_bottom_bowman",
@@ -79655,7 +79862,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_bow",
@@ -79686,7 +79895,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_crossbow",
@@ -79717,7 +79928,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "empress_hat_bowman",
@@ -79750,7 +79963,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_overall_bowman",
@@ -79781,7 +79996,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoes_bowman",
@@ -79814,7 +80031,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_gloves_bowman",
@@ -79846,7 +80065,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_cape_bowman",
@@ -79879,13 +80100,15 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoulder_bowman",
       "kind": "equipment",
       "name": "女皇的肩膀（弓箭手）",
-      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "sourceName": "西格諾斯掉落（10%，打倒時沒出局的隊員各自擲，掉自己職業的那件）",
       "type": "SHOULDERPAD",
       "level": 140,
       "jobs": [
@@ -79913,7 +80136,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_bow",
@@ -79943,7 +80168,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_crossbow",
@@ -79973,7 +80200,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "ra_chaos_hat_thief",
@@ -80007,7 +80236,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%"
+      "effect": "無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_top_thief",
@@ -80039,7 +80270,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_bottom_thief",
@@ -80071,7 +80304,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_dagger",
@@ -80102,7 +80337,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_claw",
@@ -80133,7 +80370,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_hat_thief",
@@ -80167,7 +80406,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_top_thief",
@@ -80199,7 +80440,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_bottom_thief",
@@ -80231,7 +80474,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_dagger",
@@ -80262,7 +80507,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_claw",
@@ -80293,7 +80540,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "empress_hat_thief",
@@ -80326,7 +80575,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_overall_thief",
@@ -80357,7 +80608,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoes_thief",
@@ -80390,7 +80643,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_gloves_thief",
@@ -80422,7 +80677,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_cape_thief",
@@ -80455,13 +80712,15 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoulder_thief",
       "kind": "equipment",
       "name": "女皇的肩膀（盜賊）",
-      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "sourceName": "西格諾斯掉落（10%，打倒時沒出局的隊員各自擲，掉自己職業的那件）",
       "type": "SHOULDERPAD",
       "level": 140,
       "jobs": [
@@ -80489,7 +80748,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_dagger",
@@ -80519,7 +80780,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_claw",
@@ -80549,7 +80812,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "ra_chaos_hat_pirate",
@@ -80583,7 +80848,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +10%"
+      "effect": "無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_top_pirate",
@@ -80615,7 +80882,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_bottom_pirate",
@@ -80647,7 +80916,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_knuckle",
@@ -80678,7 +80949,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_chaos_weapon_gun",
@@ -80709,7 +80982,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%"
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "setText": "🧩 混沌露塔必思套裝\n2 件：\n・主／副屬性各 +20\n・最大 HP +1,000\n・最大 MP +1,000\n3 件：\n・最大 HP／MP +10%\n・攻擊 +50\n4 件：\n・對王傷害 +30%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_hat_pirate",
@@ -80743,7 +81018,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +5%"
+      "effect": "無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_top_pirate",
@@ -80775,7 +81052,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_bottom_pirate",
@@ -80807,7 +81086,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "無視防禦 +3%"
+      "effect": "無視防禦 +3%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_knuckle",
@@ -80838,7 +81119,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "ra_normal_weapon_gun",
@@ -80869,7 +81152,9 @@
         "quests": []
       },
       "custom": true,
-      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%"
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
     },
     {
       "id": "empress_hat_pirate",
@@ -80902,7 +81187,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_overall_pirate",
@@ -80933,7 +81220,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoes_pirate",
@@ -80966,7 +81255,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_gloves_pirate",
@@ -80998,7 +81289,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_cape_pirate",
@@ -81031,13 +81324,15 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_shoulder_pirate",
       "kind": "equipment",
       "name": "女皇的肩膀（海盜）",
-      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "sourceName": "西格諾斯掉落（10%，打倒時沒出局的隊員各自擲，掉自己職業的那件）",
       "type": "SHOULDERPAD",
       "level": 140,
       "jobs": [
@@ -81065,7 +81360,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_knuckle",
@@ -81095,7 +81392,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "empress_weapon_gun",
@@ -81125,7 +81424,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
     },
     {
       "id": "katara_20",
@@ -81153,7 +81454,10 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "shopPrice": 20000,
+      "sellPrice": 10000
     },
     {
       "id": "katara_30",
@@ -81181,7 +81485,10 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "shopPrice": 50000,
+      "sellPrice": 25000
     },
     {
       "id": "katara_40",
@@ -81209,7 +81516,10 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "shopPrice": 120000,
+      "sellPrice": 60000
     },
     {
       "id": "katara_50",
@@ -81237,7 +81547,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 26850
     },
     {
       "id": "katara_60",
@@ -81265,7 +81577,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 38150
     },
     {
       "id": "katara_70",
@@ -81293,7 +81607,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 51300
     },
     {
       "id": "katara_80",
@@ -81321,7 +81637,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 66550
     },
     {
       "id": "katara_90",
@@ -81349,7 +81667,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 83650
     },
     {
       "id": "katara_100",
@@ -81377,7 +81697,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 102800
     },
     {
       "id": "katara_110",
@@ -81405,7 +81727,9 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "shadowOnly": true,
+      "sellPrice": 123950
     }
   ],
   "ringBox": [
@@ -81448,6 +81772,443 @@
   ],
   "customScrolls": [
     {
+      "id": "potential_ticket_0",
+      "kind": "scrolls",
+      "name": "特殊潛能卷軸",
+      "sourceName": "文字版自訂",
+      "type": "POTENTIAL",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 1,
+      "description": "還沒開潛能的裝備用了直接變成特殊潛能（3 條重新抽）；不佔可衝次數、不扣楓幣。到潛能頁點身上那件使用。",
+      "untradeable": true
+    },
+    {
+      "id": "potential_ticket_1",
+      "kind": "scrolls",
+      "name": "稀有潛能卷軸",
+      "sourceName": "文字版自訂",
+      "type": "POTENTIAL",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 1,
+      "description": "還沒開潛能、或潛能比稀有低階的裝備用了直接變成稀有潛能（3 條重新抽）；不佔可衝次數、不扣楓幣。到潛能頁點身上那件使用。",
+      "untradeable": true
+    },
+    {
+      "id": "potential_ticket_2",
+      "kind": "scrolls",
+      "name": "罕見潛能卷軸",
+      "sourceName": "文字版自訂",
+      "type": "POTENTIAL",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 1,
+      "description": "還沒開潛能、或潛能比罕見低階的裝備用了直接變成罕見潛能（3 條重新抽）；不佔可衝次數、不扣楓幣。到潛能頁點身上那件使用。",
+      "untradeable": true
+    },
+    {
+      "id": "potential_ticket_3",
+      "kind": "scrolls",
+      "name": "傳說潛能卷軸",
+      "sourceName": "文字版自訂",
+      "type": "POTENTIAL",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 1,
+      "description": "還沒開潛能、或潛能比傳說低階的裝備用了直接變成傳說潛能（3 條重新抽）；不佔可衝次數、不扣楓幣。到潛能頁點身上那件使用。",
+      "untradeable": true
+    },
+    {
+      "id": "white_scroll_10",
+      "kind": "scrolls",
+      "name": "純白卷軸 10%",
+      "sourceName": "文字版自訂",
+      "type": "ALL EQUIPMENT",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.1,
+      "description": "對身上裝備使用：10% 機率恢復一次被失敗卷軸扣掉的可升級次數；失敗時約 18% 機率毀掉裝備。"
+    },
+    {
+      "id": "chaos_scroll_60",
+      "kind": "scrolls",
+      "name": "混沌卷軸 60%",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "ALL EQUIPMENT",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功時，裝備目前已有的能力各自隨機增減 0～5 點，最低為 0。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "guard_white_scroll",
+      "kind": "scrolls",
+      "name": "白衣卷軸",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "ALL EQUIPMENT",
+      "stats": {},
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "description": "可在強化預覽選擇搭配。強化成功或失敗都會消耗白衣卷軸；失敗保留強化次數，黑卷仍可能毀壞裝備。純白卷軸無法搭配。"
+    },
+    {
+      "id": "super_scroll_sc_50da3cd08426",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・手套攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "GLOVES",
+      "stats": {
+        "atk": 4
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_b27036495c05",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・單手劍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "ONE-HANDED SWORD",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_3251c260bc96",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・雙手劍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "TWO-HANDED SWORD",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_92fcaa387e9b",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・單手斧攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "ONE-HANDED AXE",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_a17d4c9cc313",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・雙手斧攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "TWO-HANDED AXE",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_eaf36056d75c",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・單手棍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "ONE-HANDED BLUNT WEAPON",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_6596f6f02b19",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・雙手棍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "TWO-HANDED BLUNT WEAPON",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_fe3983c69274",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・槍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "SPEAR",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_134a0617d218",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・矛攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "POLEARM",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_74ee9507937d",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・短杖魔力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "WAND",
+      "stats": {
+        "matk": 4,
+        "int": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_bf786b627f0a",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・長杖魔力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "STAFF",
+      "stats": {
+        "matk": 4,
+        "int": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_5e3df30d95bb",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・弓攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "BOW",
+      "stats": {
+        "atk": 4,
+        "accuracy": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_bbf38a7c57c4",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・弩攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "CROSSBOW",
+      "stats": {
+        "atk": 4,
+        "accuracy": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_dbd564c283d6",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・短劍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "DAGGER",
+      "stats": {
+        "atk": 4,
+        "luk": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_098284f5c975",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・拳套攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "CLAW",
+      "stats": {
+        "atk": 4,
+        "accuracy": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_59c91b85176f",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・指虎攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "KNUCKLE",
+      "stats": {
+        "atk": 4,
+        "str": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
+      "id": "super_scroll_sc_70c4e8e9a828",
+      "kind": "scrolls",
+      "name": "超級攻擊卷軸・火槍攻擊力",
+      "sourceName": "文字版自訂（轉蛋機）",
+      "type": "GUN",
+      "stats": {
+        "atk": 4,
+        "accuracy": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6,
+      "description": "成功率 60%，能力加成是同部位 60% 卷軸的兩倍。失敗扣一次強化次數，裝備不會毀壞。"
+    },
+    {
       "id": "ring_scroll_str",
       "kind": "scrolls",
       "name": "戒指力量卷軸60%",
@@ -81461,7 +82222,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 0.6
     },
     {
       "id": "ring_scroll_dex",
@@ -81477,7 +82239,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 0.6
     },
     {
       "id": "ring_scroll_int",
@@ -81493,7 +82256,8 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 0.6
     },
     {
       "id": "ring_scroll_luk",
@@ -81509,13 +82273,15 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 0.6
     },
     {
       "id": "high_lightning_weapon",
       "kind": "scrolls",
       "name": "真．極電武器攻擊力／魔力卷軸100%",
       "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "type": "ALL WEAPONS",
       "stats": {
         "atk": 9,
         "str": 5,
@@ -81528,13 +82294,16 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 1,
+      "description": "成功率 100%，不會爆裝，用一張佔 1 次可衝次數。\n用在所有武器（含雙刀）。\n效果：攻擊 +9、STR／DEX／INT／LUK 各 +5。\n短杖、長杖加魔攻，其他武器加物攻（數字一樣，自動判斷）。"
     },
     {
       "id": "high_lightning_armor",
       "kind": "scrolls",
       "name": "真．極電防具攻擊力／魔力卷軸100%",
       "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "type": "ALL ARMOR",
       "stats": {
         "atk": 4
       },
@@ -81543,13 +82312,16 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 1,
+      "description": "成功率 100%，不會爆裝，用一張佔 1 次可衝次數。\n用在武器以外的所有裝備：帽子、上衣、褲裙、套服、鞋子、手套、披風、盾牌和各種飾品（耳環、戒指、墜飾、腰帶、肩膀、眼飾、臉飾）。\n效果：攻擊 +4。\n衝的角色是法師（含炎術士）加魔攻，其他職業加物攻（數字一樣，自動判斷）。"
     },
     {
       "id": "high_red_weapon",
       "kind": "scrolls",
       "name": "RED武器物攻／魔攻卷軸",
       "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "type": "ALL WEAPONS",
       "stats": {
         "atk": 10,
         "str": 8,
@@ -81562,13 +82334,16 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 1,
+      "description": "成功率 100%，不會爆裝，用一張佔 1 次可衝次數。\n用在所有武器（含雙刀）。\n效果：攻擊 +10、STR／DEX／INT／LUK 各 +8。\n短杖、長杖加魔攻，其他武器加物攻（數字一樣，自動判斷）。"
     },
     {
       "id": "high_red_armor",
       "kind": "scrolls",
       "name": "RED防具物攻／魔攻卷軸",
       "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "type": "ALL ARMOR",
       "stats": {
         "atk": 5
       },
@@ -81577,7 +82352,67 @@
         "npcs": [],
         "quests": []
       },
-      "custom": true
+      "custom": true,
+      "chance": 1,
+      "description": "成功率 100%，不會爆裝，用一張佔 1 次可衝次數。\n用在武器以外的所有裝備：帽子、上衣、褲裙、套服、鞋子、手套、披風、盾牌和各種飾品（耳環、戒指、墜飾、腰帶、肩膀、眼飾、臉飾）。\n效果：攻擊 +5。\n衝的角色是法師（含炎術士）加魔攻，其他職業加物攻（數字一樣，自動判斷）。"
+    },
+    {
+      "id": "sc_katara_10",
+      "kind": "scrolls",
+      "name": "雙刀攻擊力卷軸10%",
+      "sourceName": "文字版自訂（影舞者雙刀）",
+      "type": "KATARA",
+      "stats": {
+        "atk": 5,
+        "luk": 3,
+        "def": 1
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.1
+    },
+    {
+      "id": "sc_katara_60",
+      "kind": "scrolls",
+      "name": "雙刀攻擊力卷軸60%",
+      "sourceName": "文字版自訂（影舞者雙刀）",
+      "type": "KATARA",
+      "stats": {
+        "atk": 2,
+        "luk": 1
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 0.6
+    },
+    {
+      "id": "sc_katara_100",
+      "kind": "scrolls",
+      "name": "雙刀攻擊力卷軸100%",
+      "sourceName": "文字版自訂（影舞者雙刀）",
+      "type": "KATARA",
+      "stats": {
+        "atk": 1
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "chance": 1
     }
-  ]
+  ],
+  "catalogCounts": {
+    "equipment": 2006,
+    "scrolls": 309
+  }
 }
