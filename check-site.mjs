@@ -52,7 +52,7 @@ assert.equal(endgame.version, world.version, '畢業裝備必須同步目前遊�
 assert.equal(endgame.jobs.length, 18);
 for (const name of ['聖魂劍士', '烈焰巫師', '破風使者', '暗夜行者', '閃雷悍將', '影舞者'])
   assert.ok(endgame.jobs.some(job => job.name.startsWith(name)), `畢業裝備缺少${name}`);
-assert.ok(endgame.jobs.find(job => job.name === '影舞者')?.slots.find(slot => slot.slot === 'shield')?.pick?.id.startsWith('katara_'), '影舞者副手要是雙刀');
+assert.ok(endgame.jobs.find(job => job.name === '影舞者')?.slots.find(slot => slot.slot === 'shield')?.pick?.name.includes('雙刀'), '影舞者副手要是雙刀');
 for (const job of endgame.jobs) assert.ok(job.slots.find(slot => slot.slot === 'weapon')?.pick, `${job.name} 沒有畢業武器`);
 {
   const nodes = new Map(), node = selector => { if (!nodes.has(selector)) nodes.set(selector, { value: '', innerHTML: '' }); return nodes.get(selector); };
