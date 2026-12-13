@@ -70913,7 +70913,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%"
     }
   ],
-  "version": "1.16.1",
+  "version": "1.16.2",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
@@ -80375,6 +80375,38 @@
       "sellPrice": 225000
     },
     {
+      "id": "ra_chaos_katara",
+      "kind": "equipment",
+      "name": "混沌・夫尼爾雙刀",
+      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "type": "KATARA",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 24,
+        "dex": 24,
+        "atk": 96,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +30%、無視防禦 +10%",
+      "shadowOnly": true,
+      "sellPrice": 225000
+    },
+    {
       "id": "ra_normal_hat_thief",
       "kind": "equipment",
       "name": "普通・高貴的帽子（盜賊）",
@@ -80542,6 +80574,38 @@
       "custom": true,
       "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
       "setText": "🧩 普通露塔必思套裝\n2 件：\n・主／副屬性各 +10\n・最大 HP +500\n・最大 MP +500\n3 件：\n・最大 HP／MP +5%\n・攻擊 +25\n4 件：\n・對王傷害 +15%",
+      "sellPrice": 225000
+    },
+    {
+      "id": "ra_normal_katara",
+      "kind": "equipment",
+      "name": "普通・夫尼爾雙刀",
+      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "type": "KATARA",
+      "level": 150,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 12,
+        "dex": 12,
+        "atk": 72,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "effect": "對野王／突襲王傷害 +15%、無視防禦 +5%",
+      "shadowOnly": true,
       "sellPrice": 225000
     },
     {
@@ -80814,6 +80878,37 @@
       },
       "custom": true,
       "setText": "🧩 女皇套裝\n2 件：\n・物防／魔防 +300\n3 件：\n・最大 HP／MP +15%\n4 件：\n・攻擊 +15\n5 件：\n・全屬性 +25\n6 件：\n・攻擊 +30\n・對王傷害 +30%\n7 件：\n・最大 HP／MP +15%\n・攻擊 +10",
+      "sellPrice": 196000
+    },
+    {
+      "id": "empress_katara",
+      "kind": "equipment",
+      "name": "女皇的雙刀",
+      "sourceName": "露塔必思／西格諾斯（用碎片兌換）",
+      "type": "KATARA",
+      "level": 140,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "luk": 21,
+        "dex": 12,
+        "atk": 77,
+        "upgradeSlots": 9
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "shadowOnly": true,
       "sellPrice": 196000
     },
     {
@@ -82412,7 +82507,7 @@
     }
   ],
   "catalogCounts": {
-    "equipment": 2006,
+    "equipment": 2009,
     "scrolls": 309
   }
 }
