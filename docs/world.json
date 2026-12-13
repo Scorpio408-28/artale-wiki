@@ -62453,6 +62453,12 @@
           "max": 40
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.05
+        }
+      ],
       "parts": [
         {
           "key": "p1",
@@ -62487,7 +62493,7 @@
       },
       "partWord": "型態",
       "smashName": "帽子重擊",
-      "lootHint": "露塔必思褲子碎片",
+      "lootHint": "露塔必思褲子碎片、真．極電卷軸 5%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_normal_bottom"
       ],
@@ -62542,6 +62548,12 @@
           "max": 40
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.05
+        }
+      ],
       "parts": [
         {
           "key": "v1",
@@ -62564,7 +62576,7 @@
       },
       "partWord": "型態",
       "smashName": "時間之錘",
-      "lootHint": "露塔必思上衣碎片",
+      "lootHint": "露塔必思上衣碎片、真．極電卷軸 5%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_normal_top"
       ],
@@ -62618,6 +62630,12 @@
           "max": 40
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.05
+        }
+      ],
       "parts": [
         {
           "key": "q1",
@@ -62644,7 +62662,7 @@
       },
       "partWord": "型態",
       "smashName": "血之刃",
-      "lootHint": "露塔必思帽子碎片",
+      "lootHint": "露塔必思帽子碎片、真．極電卷軸 5%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_normal_hat"
       ],
@@ -62698,6 +62716,12 @@
           "max": 40
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.05
+        }
+      ],
       "parts": [
         {
           "key": "b1",
@@ -62721,7 +62745,7 @@
       },
       "partWord": "型態",
       "smashName": "尾巴橫掃",
-      "lootHint": "露塔必思武器碎片",
+      "lootHint": "露塔必思武器碎片、真．極電卷軸 5%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_normal_weapon"
       ],
@@ -62773,6 +62797,16 @@
           "id": "elixir",
           "min": 40,
           "max": 80
+        }
+      ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.1
+        },
+        {
+          "tier": "red",
+          "chance": 0.03
         }
       ],
       "parts": [
@@ -62840,7 +62874,7 @@
       },
       "partWord": "型態",
       "smashName": "帽子重擊",
-      "lootHint": "混沌露塔必思褲子碎片",
+      "lootHint": "混沌露塔必思褲子碎片、真．極電卷軸 10%、RED 卷軸 3%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_chaos_bottom"
       ],
@@ -62897,6 +62931,16 @@
           "max": 80
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.1
+        },
+        {
+          "tier": "red",
+          "chance": 0.03
+        }
+      ],
       "parts": [
         {
           "key": "v1",
@@ -62940,7 +62984,7 @@
       },
       "partWord": "型態",
       "smashName": "時間之錘",
-      "lootHint": "混沌露塔必思上衣碎片",
+      "lootHint": "混沌露塔必思上衣碎片、真．極電卷軸 10%、RED 卷軸 3%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_chaos_top"
       ],
@@ -62995,6 +63039,16 @@
           "max": 80
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.1
+        },
+        {
+          "tier": "red",
+          "chance": 0.03
+        }
+      ],
       "parts": [
         {
           "key": "q1",
@@ -63021,7 +63075,7 @@
       },
       "partWord": "型態",
       "smashName": "血之刃",
-      "lootHint": "混沌露塔必思帽子碎片",
+      "lootHint": "混沌露塔必思帽子碎片、真．極電卷軸 10%、RED 卷軸 3%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_chaos_hat"
       ],
@@ -63075,6 +63129,16 @@
           "max": 80
         }
       ],
+      "highScrolls": [
+        {
+          "tier": "lightning",
+          "chance": 0.1
+        },
+        {
+          "tier": "red",
+          "chance": 0.03
+        }
+      ],
       "parts": [
         {
           "key": "b1",
@@ -63116,7 +63180,7 @@
       },
       "partWord": "型態",
       "smashName": "尾巴橫掃",
-      "lootHint": "混沌露塔必思武器碎片",
+      "lootHint": "混沌露塔必思武器碎片、真．極電卷軸 10%、RED 卷軸 3%（每人各自擲，武器版／防具版各半）",
       "fragments": [
         "ra_frag_chaos_weapon"
       ],
@@ -63481,7 +63545,13 @@
         "9": "最終階段（團長全出）"
       },
       "partWord": "目標",
-      "lootHint": "女皇防具碎片、女皇武器碎片、女皇的肩膀",
+      "lootHint": "女皇防具碎片、女皇武器碎片、女皇的肩膀、RED 卷軸 10%（每人各自擲，武器版／防具版各半）",
+      "highScrolls": [
+        {
+          "tier": "red",
+          "chance": 0.1
+        }
+      ],
       "fragments": [
         "empress_frag_armor",
         "empress_frag_weapon"
@@ -70806,7 +70876,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%"
     }
   ],
-  "version": "1.14.2",
+  "version": "1.15.0",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
@@ -81433,6 +81503,74 @@
       "type": "RING",
       "stats": {
         "luk": 2
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true
+    },
+    {
+      "id": "high_lightning_weapon",
+      "kind": "scrolls",
+      "name": "真．極電武器攻擊力／魔力卷軸100%",
+      "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "stats": {
+        "atk": 9,
+        "str": 5,
+        "dex": 5,
+        "int": 5,
+        "luk": 5
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true
+    },
+    {
+      "id": "high_lightning_armor",
+      "kind": "scrolls",
+      "name": "真．極電防具攻擊力／魔力卷軸100%",
+      "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "stats": {
+        "atk": 4
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true
+    },
+    {
+      "id": "high_red_weapon",
+      "kind": "scrolls",
+      "name": "RED武器物攻／魔攻卷軸",
+      "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "stats": {
+        "atk": 10,
+        "str": 8,
+        "dex": 8,
+        "int": 8,
+        "luk": 8
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true
+    },
+    {
+      "id": "high_red_armor",
+      "kind": "scrolls",
+      "name": "RED防具物攻／魔攻卷軸",
+      "sourceName": "露塔必思四王、西格諾斯掉落；挑戰幣商店",
+      "stats": {
+        "atk": 5
       },
       "acquisition": {
         "monsters": [],
