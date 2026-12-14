@@ -66805,7 +66805,7 @@
       "maxLevel": 30,
       "hits": 2,
       "firstPercent": 135,
-      "maxPercent": 290,
+      "maxPercent": 320,
       "targets": 4,
       "firstMp": 16,
       "maxMp": 25,
@@ -70913,7 +70913,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%"
     }
   ],
-  "version": "1.16.5",
+  "version": "1.16.6",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
