@@ -70913,7 +70913,7 @@
       "description": "迴避 +25%、物防與魔防 +60%；替身術開著時受到的傷害 -30%"
     }
   ],
-  "version": "1.23.1",
+  "version": "1.23.2",
   "gearPrices": {
     "eq_6d28d4dbe008": [12500, 6250, 0],
     "eq_42d8531366be": [24500, 12250, 0],
@@ -75910,6 +75910,315 @@
     "bossRate": 0.04
   },
   "customEquipment": [
+    {
+      "id": "starter_sword",
+      "kind": "equipment",
+      "name": "入門木劍",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "TWO-HANDED SWORD",
+      "level": 10,
+      "jobs": [
+        "WARRIOR",
+        "BOWMAN",
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 30,
+          "range": [
+            26,
+            34
+          ]
+        },
+        "attackSpeed": 6,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_spear",
+      "kind": "equipment",
+      "name": "入門長槍",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "SPEAR",
+      "level": 10,
+      "jobs": [
+        "WARRIOR",
+        "BOWMAN",
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 32,
+          "range": [
+            28,
+            36
+          ]
+        },
+        "attackSpeed": 8,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_wand",
+      "kind": "equipment",
+      "name": "入門木製短杖",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "WAND",
+      "level": 8,
+      "jobs": [
+        "BEGINNER",
+        "WARRIOR",
+        "MAGICIAN",
+        "BOWMAN",
+        "THIEF",
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 15,
+          "range": [
+            15,
+            15
+          ]
+        },
+        "matk": {
+          "middle": 23,
+          "range": [
+            23,
+            23
+          ]
+        },
+        "attackSpeed": 6,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_bow",
+      "kind": "equipment",
+      "name": "入門長弓",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "BOW",
+      "level": 10,
+      "jobs": [
+        "BOWMAN"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 25,
+          "range": [
+            25,
+            25
+          ]
+        },
+        "attackSpeed": 6,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_dagger",
+      "kind": "equipment",
+      "name": "入門多魯科短劍",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "DAGGER",
+      "level": 5,
+      "jobs": [
+        "BEGINNER",
+        "WARRIOR",
+        "MAGICIAN",
+        "BOWMAN",
+        "THIEF",
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 20,
+          "range": [
+            20,
+            20
+          ]
+        },
+        "attackSpeed": 4,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_claw",
+      "kind": "equipment",
+      "name": "入門拳套",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "CLAW",
+      "level": 10,
+      "jobs": [
+        "THIEF"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 10,
+          "range": [
+            8,
+            12
+          ]
+        },
+        "attackSpeed": 6,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_knuckle",
+      "kind": "equipment",
+      "name": "入門鐵指虎",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "KNUCKLE",
+      "level": 10,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 18,
+          "range": [
+            16,
+            20
+          ]
+        },
+        "attackSpeed": 5,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
+    {
+      "id": "starter_gun",
+      "kind": "equipment",
+      "name": "入門火槍",
+      "sourceName": "一轉贈送（不可交易、販售）",
+      "type": "GUN",
+      "level": 10,
+      "jobs": [
+        "PIRATE"
+      ],
+      "requirements": {
+        "str": 0,
+        "dex": 0,
+        "int": 0,
+        "luk": 0
+      },
+      "stats": {
+        "atk": {
+          "middle": 13,
+          "range": [
+            11,
+            15
+          ]
+        },
+        "attackSpeed": 5,
+        "upgradeSlots": 7
+      },
+      "acquisition": {
+        "monsters": [],
+        "npcs": [],
+        "quests": []
+      },
+      "custom": true,
+      "untradeable": true,
+      "sellPrice": 0
+    },
     {
       "id": "ht_blue_dragon_shield",
       "kind": "equipment",
@@ -82507,7 +82816,7 @@
     }
   ],
   "catalogCounts": {
-    "equipment": 2009,
+    "equipment": 2017,
     "scrolls": 309
   }
 }
